@@ -1,4 +1,4 @@
-# Internships and Early-career Jobs - 2026-11-28
+# Internships and Early-career Jobs - 2026-11-29
 
 ## Summary
 
@@ -357,7 +357,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics](https://jobs.sap.com/en/jobs/744000164034508/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -633,7 +633,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [SAP iXp Intern (f/m/d) - HCM (Human Capital Management) Solution Advisory](https://jobs.sap.com/en/jobs/744000164043023/sap-ixp-intern-fmd-hcm-human-capital-management-solution-advisory/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -747,7 +747,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [SAP iXp Intern - IT End-User Support Associate (limited full-time)](https://jobs.sap.com/en/jobs/744000164058979/sap-ixp-intern-it-end-user-support-associate-limited-full-time/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -981,7 +981,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Senior Project Manager](https://jobs.sap.com/en/jobs/744000164067179/senior-project-manager/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 

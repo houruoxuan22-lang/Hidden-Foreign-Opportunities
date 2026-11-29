@@ -1,4 +1,4 @@
-# AI and Data Jobs - 2026-11-28
+# AI and Data Jobs - 2026-11-29
 
 ## Summary
 
@@ -151,7 +151,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Application Engineering Specialist - AI Focus](https://jobs.sap.com/en/jobs/744000164037431/application-engineering-specialist-ai-focus/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -193,7 +193,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics](https://jobs.sap.com/en/jobs/744000164034508/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -523,7 +523,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Sr Site Reliability Eng. Specialist - Business AI Platform team](https://jobs.sap.com/en/jobs/744000164088569/sr-site-reliability-eng-specialist-business-ai-platform-team/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Source type: china_company_career
 

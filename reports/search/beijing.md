@@ -1,4 +1,4 @@
-# Beijing Jobs - 2026-11-28
+# Beijing Jobs - 2026-11-29
 
 ## Summary
 

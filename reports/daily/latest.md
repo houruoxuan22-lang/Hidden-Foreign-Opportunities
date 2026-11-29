@@ -1,4 +1,4 @@
-# Daily Foreign Job Radar - 2026-11-28
+# Daily Foreign Job Radar - 2026-11-29
 
 ## Summary
 
@@ -43,55 +43,55 @@
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist](https://swisscham.com.cn/jobs/marketing-communications-specialist-0)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Business Development Executive/Manager 业务拓展主任/经理](https://swisscham.com.cn/jobs/business-development-executivemanager-yewutazhanzhurenjingli)
   - Location: Shanghai, China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -129,55 +129,55 @@
 
 - [SAP Next Gen – Cash Collections | Global Finance](https://jobs.sap.com/en/jobs/744000164095619/sap-next-gen-cash-collections-global-finance/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Sr Site Reliability Eng. Specialist - Business AI Platform team](https://jobs.sap.com/en/jobs/744000164088569/sr-site-reliability-eng-specialist-business-ai-platform-team/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Senior Local Reporting and Tax Compliance Specialist F/H](https://jobs.sap.com/en/jobs/744000164077759/senior-local-reporting-and-tax-compliance-specialist-fh/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Senior Local Reporting and Tax Compliance Specialist](https://jobs.sap.com/en/jobs/744000164070889/senior-local-reporting-and-tax-compliance-specialist/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Senior Project Manager](https://jobs.sap.com/en/jobs/744000164067179/senior-project-manager/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP iXp Intern - IT End-User Support Associate (limited full-time)](https://jobs.sap.com/en/jobs/744000164058979/sap-ixp-intern-it-end-user-support-associate-limited-full-time/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Application Engineering Specialist - AI Focus](https://jobs.sap.com/en/jobs/744000164037431/application-engineering-specialist-ai-focus/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP iXp Intern (f/m/d) - HCM (Human Capital Management) Solution Advisory](https://jobs.sap.com/en/jobs/744000164043023/sap-ixp-intern-fmd-hcm-human-capital-management-solution-advisory/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics](https://jobs.sap.com/en/jobs/744000164034508/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/)
   - Location: China
-  - Updated: 2026-11-28
+  - Updated: 2026-11-29
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
