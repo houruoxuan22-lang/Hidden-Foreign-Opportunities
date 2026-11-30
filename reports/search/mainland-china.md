@@ -1,8 +1,8 @@
-# Mainland China Foreign Employer Jobs - 2026-11-29
+# Mainland China Foreign Employer Jobs - 2026-11-30
 
 ## Summary
 
-- Total matching jobs: 425
+- Total matching jobs: 432
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -225,6 +225,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Associate Business Process Consultant](https://jobs.sap.com/en/jobs/744000164247959/associate-business-process-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Benefits CoE Operations Specialist F/H](https://jobs.sap.com/en/jobs/744000152969837/benefits-coe-operations-specialist-fh/)
   - Location: China
   - Updated: 2026-10-02
@@ -300,6 +306,18 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Business Process Consultant Data Science (w/m/d) – AI & SAP Retail Intelligence](https://jobs.sap.com/en/jobs/744000157540729/business-process-consultant-data-science-wmd-ai-sap-retail-intelligence/)
   - Location: China
   - Updated: 2026-10-26
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Business Processes Associate Consultant](https://jobs.sap.com/en/jobs/744000164249069/business-processes-associate-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Business Processes Associate Consultant](https://jobs.sap.com/en/jobs/744000164246817/business-processes-associate-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -561,6 +579,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Diploma Student / Intern](https://jobs.sap.com/en/jobs/744000164236949/diploma-student-intern/)
+  - Location: China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Diploma Student / Intern](https://jobs.sap.com/en/jobs/744000158307079/diploma-student-intern/)
   - Location: China
   - Updated: 2026-10-29
@@ -630,6 +654,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Engineering Manager / Tech Lead – Industry AI, Autonomous Asset Management (f/m/d)](https://jobs.sap.com/en/jobs/744000156571229/engineering-manager-tech-lead-industry-ai-autonomous-asset-management-fmd/)
   - Location: China
   - Updated: 2026-10-21
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Expert Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000164228439/expert-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-11-30
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1655,7 +1685,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP Next Gen – Cash Collections | Global Finance](https://jobs.sap.com/en/jobs/744000164095619/sap-next-gen-cash-collections-global-finance/)
   - Location: China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1992,6 +2022,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Senior Administration Specialist](https://jobs.sap.com/en/jobs/744000163614459/senior-administration-specialist/)
   - Location: China
   - Updated: 2026-11-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000164228319/senior-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-11-30
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2445,6 +2481,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Working Student (f/m/d) - SAP Human Resources, Talent Discovery / Recruiting](https://jobs.sap.com/en/jobs/744000164234358/working-student-fmd-sap-human-resources-talent-discovery-recruiting/)
+  - Location: China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Working Student (f/m/d) – Business Operations](https://jobs.sap.com/en/jobs/744000153827580/working-student-fmd-business-operations/)
   - Location: China
   - Updated: 2026-10-07
@@ -2485,19 +2527,19 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Business Development Executive/Manager 业务拓展主任/经理](https://swisscham.com.cn/jobs/business-development-executivemanager-yewutazhanzhurenjingli)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2515,31 +2557,31 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Communications Specialist](https://swisscham.com.cn/jobs/marketing-communications-specialist-0)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2557,7 +2599,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-11-29
+  - Updated: 2026-11-30
   - Source: swisscham_china
   - Source type: china_local_static
 

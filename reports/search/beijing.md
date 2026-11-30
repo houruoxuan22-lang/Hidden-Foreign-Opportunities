@@ -1,8 +1,8 @@
-# Beijing Jobs - 2026-11-29
+# Beijing Jobs - 2026-11-30
 
 ## Summary
 
-- Total matching jobs: 9
+- Total matching jobs: 12
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -26,6 +26,24 @@ Jobs with Beijing-related location signals.
   - Source type: china_local_static
 
 ### SAP China
+
+- [Associate Business Process Consultant](https://jobs.sap.com/en/jobs/744000164247959/associate-business-process-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Business Processes Associate Consultant](https://jobs.sap.com/en/jobs/744000164249069/business-processes-associate-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Business Processes Associate Consultant](https://jobs.sap.com/en/jobs/744000164246817/business-processes-associate-consultant/)
+  - Location: Beijing, China
+  - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
 
 - [iXP - SAP China AI Marketing Intern](https://jobs.sap.com/job/Beijing-iXP-SAP-China-AI-Marketing-Intern-100016/1426364433/)
   - Location: Beijing, China
