@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-11-30
+# Internships and Early-career Jobs - 2026-12-01
 
 ## Summary
 
-- Total matching jobs: 201
+- Total matching jobs: 205
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -231,6 +231,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916)
+  - Location: New York, New York, USA
+  - Updated: 2026-11-30
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
   - Location: Paris, France
   - Updated: 2026-11-05
@@ -304,6 +310,18 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [Data Science Developer Intern SAP Business AI Singapore](https://jobs.sap.com/en/jobs/744000163629119/data-science-developer-intern-sap-business-ai-singapore/)
   - Location: China
   - Updated: 2026-11-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Diploma Student / Intern](https://jobs.sap.com/en/jobs/744000164579753/diploma-student-intern/)
+  - Location: China
+  - Updated: 2026-12-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Diploma Student / Intern](https://jobs.sap.com/en/jobs/744000164585589/diploma-student-intern/)
+  - Location: China
+  - Updated: 2026-12-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -634,6 +652,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [SAP iXp - SAP Business Suite CSM & CRE Strategy & Operations iXp Intern](https://jobs.sap.com/en/jobs/744000155842614/sap-ixp-sap-business-suite-csm-cre-strategy-operations-ixp-intern/)
   - Location: China
   - Updated: 2026-10-16
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXP Business Network Intern – Solution Support Associate](https://jobs.sap.com/en/jobs/744000164587249/sap-ixp-business-network-intern-solution-support-associate/)
+  - Location: China
+  - Updated: 2026-12-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1125,14 +1149,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
-  - Location: Toronto
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
-  - Location: San Francisco, New York City, Seattle
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1161,14 +1185,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867)
-  - Location: London
+- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130883)
+  - Location: Singapore
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130883)
-  - Location: Singapore
+- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867)
+  - Location: London
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type

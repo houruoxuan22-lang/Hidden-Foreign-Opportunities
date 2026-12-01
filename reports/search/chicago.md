@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-11-30
+# Chicago Jobs - 2026-12-01
 
 ## Summary
 
-- Total matching jobs: 98
+- Total matching jobs: 99
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -276,6 +276,12 @@ Jobs with Chicago-related location signals.
 - [Partner Development Manager, Financial Partnership Capabilities](https://stripe.com/jobs/search?gh_jid=8208523)
   - Location: US-Remote; US- Chicago; US-Atlanta; Canada-Toronto; Canada-Remote
   - Updated: 2026-09-28
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Partner Development Manager, Global Networks](https://stripe.com/jobs/search?gh_jid=8415849)
+  - Location: US-Remote; US- Chicago; US-Atlanta; US-Seattle; Canada-Toronto; Canada-Remote
+  - Updated: 2026-11-30
   - Source: greenhouse
   - Source type: Unknown source type
 

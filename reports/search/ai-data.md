@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-11-30
+# AI and Data Jobs - 2026-12-01
 
 ## Summary
 
-- Total matching jobs: 131
+- Total matching jobs: 134
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -251,6 +251,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Machine Learning Engineering Specialist - SAP Labs East Asia Singapore](https://jobs.sap.com/en/jobs/744000164578379/machine-learning-engineering-specialist-sap-labs-east-asia-singapore/)
+  - Location: China
+  - Updated: 2026-12-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [P&C Data Management Associate](https://jobs.sap.com/en/jobs/744000154434205/pc-data-management-associate/)
   - Location: China
   - Updated: 2026-10-09
@@ -431,9 +437,21 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000164601346/senior-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000164228319/senior-adoption-strategy-manager-ai-expertise/)
   - Location: China
   - Updated: 2026-11-30
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Adoption Strategy Manager – AI Expertise](https://jobs.sap.com/en/jobs/744000164597494/senior-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -615,7 +633,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Engineering Manager, Stream Analytics](https://stripe.com/jobs/search?gh_jid=8317310)
   - Location: US-Remote
-  - Updated: 2026-11-20
+  - Updated: 2026-11-30
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -697,14 +715,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
-  - Location: Toronto
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
-  - Location: San Francisco, New York City, Seattle
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
