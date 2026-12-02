@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-01
+# Marketing and Communications Jobs - 2026-12-02
 
 ## Summary
 
-- Total matching jobs: 67
+- Total matching jobs: 69
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -139,6 +139,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP Next Gen Mexico - Business One Sales Marketing LAC](https://jobs.sap.com/en/jobs/744000164872389/sap-next-gen-mexico-business-one-sales-marketing-lac/)
+  - Location: China
+  - Updated: 2026-12-02
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Platform Engineer (f/m/d) for LoB & Industry Content Integration — Data Science (Physical AI)](https://jobs.sap.com/en/jobs/744000155998748/senior-platform-engineer-fmd-for-lob-industry-content-integration-data-science-physical-ai/)
   - Location: China
   - Updated: 2026-10-27
@@ -174,6 +180,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 - [Americas Field Marketing, Financial Services](https://stripe.com/jobs/search?gh_jid=8332880)
   - Location: US Remote
   - Updated: 2026-11-02
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Americas Field Marketing, Velocity](https://stripe.com/jobs/search?gh_jid=8332884)
+  - Location: US Remote
+  - Updated: 2026-12-01
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -243,6 +255,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Growth Marketing Manager, Lifecycle](https://stripe.com/jobs/search?gh_jid=8082149)
+  - Location: Remote, US
+  - Updated: 2026-12-02
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Head of Market Intelligence, Product Marketing](https://stripe.com/jobs/search?gh_jid=8036235)
   - Location: SF, Seattle, NYC, Chicago, Remote in the US
   - Updated: 2026-10-29
@@ -258,12 +276,6 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 - [Integrated Marketing Lead, Cross Product](https://stripe.com/jobs/search?gh_jid=8187572)
   - Location: Remote US
   - Updated: 2026-10-22
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Lifecycle Marketing Manager, Capital](https://stripe.com/jobs/search?gh_jid=8082149)
-  - Location: Remote, US
-  - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -291,9 +303,9 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Marketing Strategy & Operations Business Partner](https://stripe.com/jobs/search?gh_jid=8329719)
+- [Marketing Strategy & Operations Business Partner, OCMO](https://stripe.com/jobs/search?gh_jid=8329719)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US 
-  - Updated: 2026-11-19
+  - Updated: 2026-12-02
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -403,19 +415,19 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist](https://swisscham.com.cn/jobs/marketing-communications-specialist-0)
   - Location: Shanghai, China
-  - Updated: 2026-12-01
+  - Updated: 2026-12-02
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-01
+  - Updated: 2026-12-02
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-01
+  - Updated: 2026-12-02
   - Source: swisscham_china
   - Source type: china_local_static
 

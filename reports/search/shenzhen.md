@@ -1,4 +1,4 @@
-# Shenzhen Jobs - 2026-12-01
+# Shenzhen Jobs - 2026-12-02
 
 ## Summary
 
