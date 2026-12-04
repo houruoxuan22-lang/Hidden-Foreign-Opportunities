@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-02
+# Marketing and Communications Jobs - 2026-12-04
 
 ## Summary
 
-- Total matching jobs: 69
+- Total matching jobs: 70
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -333,6 +333,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Platform Partner Marketing Manager](https://stripe.com/jobs/search?gh_jid=8404125)
+  - Location: US-Remote or San Francisco
+  - Updated: 2026-12-02
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [PMM Lead, Executive Content & Experiences ](https://stripe.com/jobs/search?gh_jid=8178459)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
   - Updated: 2026-10-07
@@ -415,19 +421,19 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist](https://swisscham.com.cn/jobs/marketing-communications-specialist-0)
   - Location: Shanghai, China
-  - Updated: 2026-12-02
+  - Updated: 2026-12-04
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-02
+  - Updated: 2026-12-04
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-02
+  - Updated: 2026-12-04
   - Source: swisscham_china
   - Source type: china_local_static
 

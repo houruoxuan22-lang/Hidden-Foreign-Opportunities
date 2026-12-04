@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-02
+# Chicago Jobs - 2026-12-04
 
 ## Summary
 
-- Total matching jobs: 99
+- Total matching jobs: 100
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -594,6 +594,12 @@ Jobs with Chicago-related location signals.
 - [Technical Partner Manager - Networks](https://stripe.com/jobs/search?gh_jid=7543679)
   - Location: US-Remote; US-Chicago; US-Atlanta; Canada-Toronto
   - Updated: 2026-08-18
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Technical Program Manager, Internal Systems ](https://stripe.com/jobs/search?gh_jid=8223113)
+  - Location: New York, New York, Chicago, Atlanta, San Fransisco, US Remote  
+  - Updated: 2026-12-03
   - Source: greenhouse
   - Source type: Unknown source type
 

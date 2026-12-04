@@ -1,4 +1,4 @@
-# Chengdu Jobs - 2026-12-02
+# Chengdu Jobs - 2026-12-04
 
 ## Summary
 
