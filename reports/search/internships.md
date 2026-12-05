@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-12-04
+# Internships and Early-career Jobs - 2026-12-05
 
 ## Summary
 
-- Total matching jobs: 207
+- Total matching jobs: 210
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -87,7 +87,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449)
   - Location: In-Office
-  - Updated: 2026-11-17
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -105,19 +105,19 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Product Manager Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Product Manager Intern (2027) - Lisbon, PT](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Product Manager Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -153,19 +153,19 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Software Engineer Intern (2027)](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineer Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineer Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211)
   - Location: In-Office
-  - Updated: 2026-11-09
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -197,7 +197,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440)
   - Location: Paris, France
-  - Updated: 2026-11-05
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -237,14 +237,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
-  - Location: Madrid, Spain
+- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
+  - Location: Paris, France
   - Updated: 2026-11-05
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
-  - Location: Paris, France
+- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
+  - Location: Madrid, Spain
   - Updated: 2026-11-05
   - Source: greenhouse
   - Source type: Unknown source type
@@ -721,6 +721,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP iXp Intern - Concur Customer Marketing](https://jobs.sap.com/en/jobs/744000165311949/sap-ixp-intern-concur-customer-marketing/)
+  - Location: China
+  - Updated: 2026-12-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP iXp Intern - Customer Renewal Center](https://jobs.sap.com/en/jobs/744000153791530/sap-ixp-intern-customer-renewal-center/)
   - Location: China
   - Updated: 2026-10-07
@@ -736,6 +742,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [SAP iXp Intern - Digital Value Advisor](https://jobs.sap.com/en/jobs/744000153191259/sap-ixp-intern-digital-value-advisor/)
   - Location: China
   - Updated: 2026-10-04
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Field Marketing](https://jobs.sap.com/en/jobs/744000165311889/sap-ixp-intern-field-marketing/)
+  - Location: China
+  - Updated: 2026-12-05
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -790,6 +802,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [SAP iXp Intern - Marketing and Communications Coordinator](https://jobs.sap.com/en/jobs/744000153268167/sap-ixp-intern-marketing-and-communications-coordinator/)
   - Location: China
   - Updated: 2026-10-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Partner Support Specialist](https://jobs.sap.com/en/jobs/744000165311083/sap-ixp-intern-partner-support-specialist/)
+  - Location: China
+  - Updated: 2026-12-05
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1119,14 +1137,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
-  - Location: San Francisco, New York City, Seattle
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1149,14 +1167,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
-  - Location: New York, Seattle, South San Francisco HQ
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
-  - Location: Toronto
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1173,15 +1191,15 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
-  - Location: Toronto
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681)
   - Location: San Francisco, Seattle, New York City
   - Updated: 2026-11-23
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
+  - Location: Toronto
+  - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 

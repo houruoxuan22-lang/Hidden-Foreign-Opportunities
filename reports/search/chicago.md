@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-04
+# Chicago Jobs - 2026-12-05
 
 ## Summary
 
-- Total matching jobs: 100
+- Total matching jobs: 101
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -348,6 +348,12 @@ Jobs with Chicago-related location signals.
 - [People Operations Specialist, HR Compliance](https://stripe.com/jobs/search?gh_jid=8189015)
   - Location: Chicago, US-Remote
   - Updated: 2026-11-03
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [People Process Optimization Specialist](https://stripe.com/jobs/search?gh_jid=8386608)
+  - Location: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 

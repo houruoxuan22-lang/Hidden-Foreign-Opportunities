@@ -1,8 +1,8 @@
-# Shanghai Jobs - 2026-12-04
+# Shanghai Jobs - 2026-12-05
 
 ## Summary
 
-- Total matching jobs: 31
+- Total matching jobs: 32
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -163,13 +163,13 @@ Jobs with Shanghai-related location signals.
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -187,18 +187,24 @@ Jobs with Shanghai-related location signals.
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Project assistant 市场 & 项目助理（实习生）](https://swisscham.com.cn/jobs/marketing-project-assistant-shichang-xiangmuzhulishixisheng)
   - Location: Shanghai, China
   - Updated: 2026-11-19
+  - Source: swisscham_china
+  - Source type: china_local_static
+
+- [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
+  - Location: Shanghai, China
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static

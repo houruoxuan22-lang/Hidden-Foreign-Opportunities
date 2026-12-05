@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-04
+# Marketing and Communications Jobs - 2026-12-05
 
 ## Summary
 
-- Total matching jobs: 70
+- Total matching jobs: 72
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -118,6 +118,18 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 - [Marketing Execution Expert- JingDigital--BJ/SH](https://jobs.sap.com/job/Beijing-Marketing-Execution-Expert-JingDigital-BJSH-100016/1418500233/)
   - Location: Beijing, China
   - Updated: 2026-09-06
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Concur Customer Marketing](https://jobs.sap.com/en/jobs/744000165311949/sap-ixp-intern-concur-customer-marketing/)
+  - Location: China
+  - Updated: 2026-12-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Field Marketing](https://jobs.sap.com/en/jobs/744000165311889/sap-ixp-intern-field-marketing/)
+  - Location: China
+  - Updated: 2026-12-05
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -427,13 +439,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-04
+  - Updated: 2026-12-05
   - Source: swisscham_china
   - Source type: china_local_static
 
