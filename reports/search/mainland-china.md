@@ -1,4 +1,4 @@
-# Mainland China Foreign Employer Jobs - 2026-12-05
+# Mainland China Foreign Employer Jobs - 2026-12-06
 
 ## Summary
 
@@ -143,7 +143,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325709/ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1037,7 +1037,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Principal AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325344/principal-ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1073,7 +1073,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Principal Product Manager for SAP Business Data Cloud Context and Ontology](https://jobs.sap.com/en/jobs/744000165327119/principal-product-manager-for-sap-business-data-cloud-context-and-ontology/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1097,7 +1097,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Product Management Specialist](https://jobs.sap.com/en/jobs/744000165320269/product-management-specialist/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1349,7 +1349,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)](https://jobs.sap.com/en/jobs/744000165316999/sap-concur-senior-solution-sales-executive-nationals-southeast-region/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2773,13 +2773,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2803,13 +2803,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2821,13 +2821,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2839,7 +2839,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -2851,7 +2851,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 

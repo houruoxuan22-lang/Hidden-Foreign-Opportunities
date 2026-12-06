@@ -1,4 +1,4 @@
-# Sales and Business Development Jobs - 2026-12-05
+# Sales and Business Development Jobs - 2026-12-06
 
 ## Summary
 
@@ -853,7 +853,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)](https://jobs.sap.com/en/jobs/744000165316999/sap-concur-senior-solution-sales-executive-nationals-southeast-region/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 

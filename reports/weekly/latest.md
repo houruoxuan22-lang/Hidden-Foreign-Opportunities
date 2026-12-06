@@ -1,11 +1,11 @@
-# Weekly Job Trend Report - 2026-12-05
+# Weekly Job Trend Report - 2026-12-06
 
 ## Summary
 
-- Snapshot window: 2026-11-29 to 2026-12-05
+- Snapshot window: 2026-11-30 to 2026-12-06
 - Snapshot days available: 6
 - Latest total relevant jobs: 1092
-- Change vs first available snapshot: 69
+- Change vs first available snapshot: 62
 
 ## Skill Trend Signals
 
@@ -15,8 +15,8 @@
 - SQL: 93 (+1)
 - Python: 93 (+6)
 - Operations: 64 (+1)
-- Excel: 56 (+5)
-- Consulting: 51 (+5)
+- Excel: 56 (+4)
+- Consulting: 51 (+2)
 - Engineering: 49 (+3)
 - CRM: 48 (0)
 - Product: 44 (+3)

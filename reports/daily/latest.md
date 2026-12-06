@@ -1,4 +1,4 @@
-# Daily Foreign Job Radar - 2026-12-05
+# Daily Foreign Job Radar - 2026-12-06
 
 ## Summary
 
@@ -43,49 +43,49 @@
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -135,31 +135,31 @@
 
 - [Principal Product Manager for SAP Business Data Cloud Context and Ontology](https://jobs.sap.com/en/jobs/744000165327119/principal-product-manager-for-sap-business-data-cloud-context-and-ontology/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325709/ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Principal AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325344/principal-ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Product Management Specialist](https://jobs.sap.com/en/jobs/744000165320269/product-management-specialist/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)](https://jobs.sap.com/en/jobs/744000165316999/sap-concur-senior-solution-sales-executive-nationals-southeast-region/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 

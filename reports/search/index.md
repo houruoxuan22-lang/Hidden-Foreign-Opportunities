@@ -1,4 +1,4 @@
-# Searchable Job Reports - 2026-12-05
+# Searchable Job Reports - 2026-12-06
 
 This folder contains filtered job reports generated from `data/jobs.json`.
 

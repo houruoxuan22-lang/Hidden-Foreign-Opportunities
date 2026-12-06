@@ -1,4 +1,4 @@
-# Internships and Early-career Jobs - 2026-12-05
+# Internships and Early-career Jobs - 2026-12-06
 
 ## Summary
 

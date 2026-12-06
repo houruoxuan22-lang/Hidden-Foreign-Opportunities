@@ -1,4 +1,4 @@
-# AI and Data Jobs - 2026-12-05
+# AI and Data Jobs - 2026-12-06
 
 ## Summary
 
@@ -91,7 +91,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325709/ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -301,7 +301,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Principal AI Data Engineer](https://jobs.sap.com/en/jobs/744000165325344/principal-ai-data-engineer/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -313,7 +313,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Principal Product Manager for SAP Business Data Cloud Context and Ontology](https://jobs.sap.com/en/jobs/744000165327119/principal-product-manager-for-sap-business-data-cloud-context-and-ontology/)
   - Location: China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: sap_careers
   - Source type: china_company_career
 

@@ -1,4 +1,4 @@
-# Shanghai Jobs - 2026-12-05
+# Shanghai Jobs - 2026-12-06
 
 ## Summary
 
@@ -163,13 +163,13 @@ Jobs with Shanghai-related location signals.
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -187,13 +187,13 @@ Jobs with Shanghai-related location signals.
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -205,6 +205,6 @@ Jobs with Shanghai-related location signals.
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-05
+  - Updated: 2026-12-06
   - Source: swisscham_china
   - Source type: china_local_static
