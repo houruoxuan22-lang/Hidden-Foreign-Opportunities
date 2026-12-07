@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-06
+# AI and Data Jobs - 2026-12-07
 
 ## Summary
 
-- Total matching jobs: 139
+- Total matching jobs: 142
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -86,6 +86,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [AI Application Engineer Associate](https://jobs.sap.com/en/jobs/744000163610600/ai-application-engineer-associate/)
   - Location: China
   - Updated: 2026-11-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [AI Backend Engineer](https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/)
+  - Location: China
+  - Updated: 2026-12-07
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -176,6 +182,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Cloud Developer - Gen AI Assistant Development](https://jobs.sap.com/en/jobs/744000158796650/cloud-developer-gen-ai-assistant-development/)
   - Location: China
   - Updated: 2026-11-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Data and Applied Science Associate](https://jobs.sap.com/en/jobs/744000165683249/data-and-applied-science-associate/)
+  - Location: China
+  - Updated: 2026-12-07
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -503,6 +515,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://jobs.sap.com/en/jobs/744000165690709/senior-aiagentic-engineering-specialist-in-quote-to-cash-2/)
+  - Location: China
+  - Updated: 2026-12-07
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Application AI Engineer - Globalization E-Invoicing Unit](https://jobs.sap.com/en/jobs/744000154718139/senior-application-ai-engineer-globalization-e-invoicing-unit/)
   - Location: China
   - Updated: 2026-10-11
@@ -721,19 +739,13 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
   - Location: San Francisco, New York City, Seattle
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
   - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
@@ -741,6 +753,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
   - Location: New York, Seattle, South San Francisco HQ
+  - Updated: 2026-11-19
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
