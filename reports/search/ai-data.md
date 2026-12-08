@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-07
+# AI and Data Jobs - 2026-12-08
 
 ## Summary
 
-- Total matching jobs: 142
+- Total matching jobs: 147
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -80,6 +80,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [(Junior) Data Engineer - Integration & AI](https://jobs.sap.com/en/jobs/744000153237348/junior-data-engineer-integration-ai/)
   - Location: China
   - Updated: 2026-10-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [AI Application Engineer - SAP Globalization](https://jobs.sap.com/en/jobs/744000165922364/ai-application-engineer-sap-globalization/)
+  - Location: China
+  - Updated: 2026-12-08
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -167,6 +173,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Associate AI Application Engineer - SAP Globalization](https://jobs.sap.com/en/jobs/744000165925068/associate-ai-application-engineer-sap-globalization/)
+  - Location: China
+  - Updated: 2026-12-08
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Business Process Consultant Data Science (w/m/d) – AI & SAP Retail Intelligence](https://jobs.sap.com/en/jobs/744000157540729/business-process-consultant-data-science-wmd-ai-sap-retail-intelligence/)
   - Location: China
   - Updated: 2026-10-26
@@ -224,6 +236,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Engineering Manager / Tech Lead – Industry AI, Autonomous Asset Management (f/m/d)](https://jobs.sap.com/en/jobs/744000156571229/engineering-manager-tech-lead-industry-ai-autonomous-asset-management-fmd/)
   - Location: China
   - Updated: 2026-10-21
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Expert Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000165954649/expert-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-08
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -473,6 +491,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000165953074/senior-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-08
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000164601346/senior-adoption-strategy-manager-ai-expertise/)
   - Location: China
   - Updated: 2026-12-01
@@ -649,14 +673,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -796,6 +820,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Product Manager, Growth AI Outreach Motion ](https://stripe.com/jobs/search?gh_jid=7809139)
   - Location: Toronto, Remote- Canada
   - Updated: 2026-08-18
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Recruiting Business Operations Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
+  - Location: US-Remote, Chicago, Atlanta
+  - Updated: 2026-12-07
   - Source: greenhouse
   - Source type: Unknown source type
 

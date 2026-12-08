@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-07
+# Chicago Jobs - 2026-12-08
 
 ## Summary
 
-- Total matching jobs: 101
+- Total matching jobs: 103
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -108,6 +108,12 @@ Jobs with Chicago-related location signals.
 - [Data Excellence Manager ](https://stripe.com/jobs/search?gh_jid=8106026)
   - Location: US Remote, Chicago, SF, Seattle, NYC
   - Updated: 2026-10-07
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Deal Pricing Lead](https://stripe.com/jobs/search?gh_jid=8397983)
+  - Location: SF, NYC, Seattle, Chicago, Remote
+  - Updated: 2026-12-08
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -353,7 +359,7 @@ Jobs with Chicago-related location signals.
 
 - [People Process Optimization Specialist](https://stripe.com/jobs/search?gh_jid=8386608)
   - Location: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto
-  - Updated: 2026-12-04
+  - Updated: 2026-12-07
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -438,6 +444,12 @@ Jobs with Chicago-related location signals.
 - [Program Manager, GTM Strategic Programs](https://stripe.com/jobs/search?gh_jid=8042309)
   - Location: US-Remote, Chicago
   - Updated: 2026-10-29
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Recruiting Business Operations Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
+  - Location: US-Remote, Chicago, Atlanta
+  - Updated: 2026-12-07
   - Source: greenhouse
   - Source type: Unknown source type
 

@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-07
+# Marketing and Communications Jobs - 2026-12-08
 
 ## Summary
 
-- Total matching jobs: 72
+- Total matching jobs: 73
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -267,6 +267,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Growth Marketing Manager, Lifecycle](https://stripe.com/jobs/search?gh_jid=8257502)
+  - Location: Remote, US
+  - Updated: 2026-12-07
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Growth Marketing Manager, Lifecycle](https://stripe.com/jobs/search?gh_jid=8082149)
   - Location: Remote, US
   - Updated: 2026-12-02
@@ -439,13 +445,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-07
+  - Updated: 2026-12-08
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-07
+  - Updated: 2026-12-08
   - Source: swisscham_china
   - Source type: china_local_static
 
