@@ -1,4 +1,4 @@
-# Chicago Jobs - 2026-12-10
+# Chicago Jobs - 2026-12-11
 
 ## Summary
 
@@ -447,9 +447,9 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Recruiting Business Operations Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
+- [Recruiting Biz Ops - Business Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
   - Location: US-Remote, Chicago, Atlanta
-  - Updated: 2026-12-07
+  - Updated: 2026-12-10
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -459,13 +459,13 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=7230921)
+- [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=8175824)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-02
+  - Updated: 2026-12-10
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Risk Operations Analyst - Restricted Business Operations ](https://stripe.com/jobs/search?gh_jid=8175824)
+- [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=7230921)
   - Location: Chicago, Atlanta, US-Remote, Toro
   - Updated: 2026-12-02
   - Source: greenhouse

@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-10
+# AI and Data Jobs - 2026-12-11
 
 ## Summary
 
-- Total matching jobs: 148
+- Total matching jobs: 149
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -278,6 +278,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Lead Sr Legal Counsel-Local Data Protection Officer for Greater China (GC), DPPC Korea, Japan](https://jobs.sap.com/job/Beijing-Lead-Sr-Legal-Counsel-Local-Data-Protection-Officer-for-Greater-China-%28GC%29%2C-DPPC-Korea%2C-Japan-100016/1427235433/)
   - Location: Beijing, China
   - Updated: 2026-09-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Machine Learning Engineering Expert — Commerce Cloud](https://jobs.sap.com/en/jobs/744000166685229/machine-learning-engineering-expert-commerce-cloud/)
+  - Location: China
+  - Updated: 2026-12-11
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -679,14 +685,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -829,19 +835,19 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Recruiting Business Operations Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
+- [Recruiting Biz Ops - Business Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
   - Location: US-Remote, Chicago, Atlanta
-  - Updated: 2026-12-07
+  - Updated: 2026-12-10
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=8175824)
+  - Location: Chicago, Atlanta, US-Remote, Toro
+  - Updated: 2026-12-10
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=7230921)
-  - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-02
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Risk Operations Analyst - Restricted Business Operations ](https://stripe.com/jobs/search?gh_jid=8175824)
   - Location: Chicago, Atlanta, US-Remote, Toro
   - Updated: 2026-12-02
   - Source: greenhouse
