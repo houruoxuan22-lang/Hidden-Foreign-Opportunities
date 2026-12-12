@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-11
+# Chicago Jobs - 2026-12-12
 
 ## Summary
 
-- Total matching jobs: 103
+- Total matching jobs: 104
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -135,13 +135,13 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
@@ -186,6 +186,12 @@ Jobs with Chicago-related location signals.
 - [GTM Sourcer (Fixed Term Contract)](https://stripe.com/jobs/search?gh_jid=8230564)
   - Location: Chicago, Atlanta, US-Remote, Toronto
   - Updated: 2026-10-07
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690)
+  - Location: Chicago, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Source type: Unknown source type
 

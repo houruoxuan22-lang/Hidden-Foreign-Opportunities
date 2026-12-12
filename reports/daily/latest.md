@@ -1,33 +1,33 @@
-# Daily Foreign Job Radar - 2026-12-11
+# Daily Foreign Job Radar - 2026-12-12
 
 ## Summary
 
-- Total relevant jobs: 1155
+- Total relevant jobs: 1168
 - Companies tracked in this report: 6
 - China / APAC relevant jobs: 91
-- Global remote jobs: 416
+- Global remote jobs: 418
 - Other international jobs: 46
 - US / Canada jobs: 51
 - Other relevant jobs: 45
 
 ## Skill Signals
 
-- Communication: 216
+- Communication: 217
 - Sales: 139
 - Project Management: 134
-- Python: 98
-- SQL: 95
-- Operations: 63
-- Excel: 57
-- Consulting: 53
-- CRM: 52
+- Python: 101
+- SQL: 97
+- Operations: 65
+- Excel: 59
+- Consulting: 54
+- CRM: 53
 - Engineering: 50
 - Product: 44
 - Customer Success: 36
 - Tableau: 28
 - Mandarin: 27
-- LLM: 26
-- AI: 23
+- LLM: 27
+- AI: 24
 - Cross-border: 22
 - Marketing: 18
 - Data: 14
@@ -43,49 +43,49 @@
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-11
+  - Updated: 2026-12-12
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -132,6 +132,72 @@
   - Status: Listed on official career page at report generation
 
 #### SAP China
+
+- [Senior Application Engineering, Supply Chain Management Autonomous Suite, Palo Alto](https://jobs.sap.com/en/jobs/744000166782079/senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Principal Machine Learning Engineer, Supply Chain Management Autonomous Suite, Palo Alto](https://jobs.sap.com/en/jobs/744000166781069/principal-machine-learning-engineer-supply-chain-management-autonomous-suite-palo-alto/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [IT Technology Services Senior Specialist (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166752999/it-technology-services-senior-specialist-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [IT Architecture Senior Specialist (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166752359/it-architecture-senior-specialist-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Solution Support Engineer (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166751459/solution-support-engineer-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [SAP iXp Intern – Customer Engagement Advisory](https://jobs.sap.com/en/jobs/744000166739119/sap-ixp-intern-customer-engagement-advisory/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Chief Domain Advisor - AI Advisory EC&O: Engineering, Construction, and Operations](https://jobs.sap.com/en/jobs/744000166736419/chief-domain-advisor-ai-advisory-eco-engineering-construction-and-operations/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Talent Discovery Recruiting Specialist](https://jobs.sap.com/en/jobs/744000166723289/talent-discovery-recruiting-specialist/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [SAP Senior Success Plan Manager (South)](https://jobs.sap.com/en/jobs/744000166723219/sap-senior-success-plan-manager-south/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [SAP NS2 Senior AI & BTP Consultant](https://jobs.sap.com/en/jobs/744000166711343/sap-ns2-senior-ai-btp-consultant/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Expert Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000166708209/expert-adoption-strategy-manager-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-12
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
 
 - [Senior Compliance and Obligation Project Advisor (f/m/d) (Limited Position)](https://jobs.sap.com/en/jobs/744000166685980/senior-compliance-and-obligation-project-advisor-fmd-limited-position/)
   - Location: China
@@ -3406,15 +3472,15 @@
 
 #### Datadog
 
-- [Customer Success Associate](https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716)
+- [Customer Success Associate](https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779)
   - Location: Tokyo, Japan
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Customer Success Associate](https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779)
+- [Customer Success Associate](https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716)
   - Location: Tokyo, Japan
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3426,7 +3492,7 @@
 
 - [Strategic Account Executive (Hong Kong Market)](https://careers.datadoghq.com/detail/7442122/?gh_jid=7442122)
   - Location: Singapore, Singapore
-  - Updated: 2026-11-26
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3474,12 +3540,6 @@
 
 #### Cloudflare
 
-- [Manager, Customer Engineering (China)](https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744)
-  - Location: Hybrid
-  - Updated: 2026-12-06
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Named Account Executive, FSI (Hong Kong)](https://boards.greenhouse.io/cloudflare/jobs/7868936?gh_jid=7868936)
   - Location: Hybrid
   - Updated: 2026-12-04
@@ -3525,6 +3585,12 @@
 - [Senior Territory Account Executive - Shanghai ](https://boards.greenhouse.io/cloudflare/jobs/8323918?gh_jid=8323918)
   - Location: Distributed
   - Updated: 2026-12-04
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Manager, Customer Engineering (China)](https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744)
+  - Location: Hybrid
+  - Updated: 2026-12-06
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3647,15 +3713,15 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
-  - Location: US-SF, US-Seattle, US-West-Remote
-  - Updated: 2026-12-03
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
   - Location: San Francisco, Seattle, Remote
   - Updated: 2026-12-10
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
+  - Location: US-SF, US-Seattle, US-West-Remote
+  - Updated: 2026-12-03
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3803,13 +3869,13 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
@@ -3848,6 +3914,12 @@
 - [GTM Recruiter, OpenRouter (Fixed Term)](https://stripe.com/jobs/search?gh_jid=8404131)
   - Location: SF, NYC, CHI, US-Remote
   - Updated: 2026-11-20
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690)
+  - Location: Chicago, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3991,12 +4063,6 @@
 
 - [Policy Lead, AI Infrastructure](https://stripe.com/jobs/search?gh_jid=8334556)
   - Location: US-Remote
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Pre-Sales Solutions Architect, Money Management](https://stripe.com/jobs/search?gh_jid=7370967)
-  - Location: NYC, SF, Chi, Remote
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
@@ -4328,6 +4394,12 @@
 - [Transaction Fraud Architect](https://stripe.com/jobs/search?gh_jid=8203220)
   - Location: SF-HQ, Chicago, New York, US-Remote
   - Updated: 2026-11-24
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Pre-Sales Solutions Architect, Money Management](https://stripe.com/jobs/search?gh_jid=7370967)
+  - Location: NYC, SF, Chi, Remote
+  - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -5337,19 +5409,19 @@
 
 - [Certification Program Lead](https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469)
   - Location: California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Developer Advocate - Service Management](https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662)
   - Location: California, USA, Remote; New York, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Developer Advocate - Service Management EMEA](https://careers.datadoghq.com/detail/8161455/?gh_jid=8161455)
   - Location: France, Remote; Spain, Remote; The Netherlands, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -5361,13 +5433,13 @@
 
 - [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886)
   - Location: Colombia, Remote
-  - Updated: 2026-11-11
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876)
   - Location: Texas, USA, Remote
-  - Updated: 2026-12-10
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -5391,145 +5463,145 @@
 
 - [Director, Enterprise Sales (SLED)](https://careers.datadoghq.com/detail/8314112/?gh_jid=8314112)
   - Location: District of Columbia, USA, Remote; Georgia, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-11-06
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478)
   - Location: The Netherlands, Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Engineer - Germany](https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434)
   - Location: Germany, Remote
-  - Updated: 2026-11-26
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Engineer - Rockies](https://careers.datadoghq.com/detail/7857714/?gh_jid=7857714)
   - Location: Colorado, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Engineer - SLED](https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903)
   - Location: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-01
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138)
-  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
-  - Updated: 2026-11-06
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405)
-  - Location: Texas, USA, Remote
-  - Updated: 2026-11-05
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857)
-  - Location: North Carolina, USA, Remote; Tennessee, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155)
   - Location: Florida, USA, Remote
-  - Updated: 2026-12-10
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857)
+  - Location: North Carolina, USA, Remote; Tennessee, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822)
   - Location: Georgia, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138)
+  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405)
+  - Location: Texas, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Executive (FED)](https://careers.datadoghq.com/detail/7421284/?gh_jid=7421284)
   - Location: Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-11-13
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Executive (SLED)](https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039)
   - Location: Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Sales Executive (SLED)](https://careers.datadoghq.com/detail/6379544/?gh_jid=6379544)
   - Location: Washington, USA, Remote
-  - Updated: 2026-11-05
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132)
-  - Location: District of Columbia, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245)
   - Location: California, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132)
+  - Location: District of Columbia, USA, Remote; North Carolina, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Key Accounts Executive](https://careers.datadoghq.com/detail/7579684/?gh_jid=7579684)
   - Location: Illinois, USA, Remote; Michigan, USA, Remote; Minnesota, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Key Accounts Executive](https://careers.datadoghq.com/detail/7409247/?gh_jid=7409247)
   - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Major Account Manager](https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312)
   - Location: Florida, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Major Account Manager](https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958)
-  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-11-10
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Major Account Manager](https://careers.datadoghq.com/detail/7630041/?gh_jid=7630041)
   - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Major Account Manager](https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958)
+  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Major Account Manager (UK)](https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867)
   - Location: United Kingdom, Remote
-  - Updated: 2026-11-16
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Manager, Accounts Payable](https://careers.datadoghq.com/detail/8434351/?gh_jid=8434351)
   - Location: California, USA, Remote; Colorado, USA, Remote; Massachusetts, USA, Remote
-  - Updated: 2026-12-02
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [National Partner Manager](https://careers.datadoghq.com/detail/8402937/?gh_jid=8402937)
   - Location: Texas, USA, Remote
-  - Updated: 2026-12-01
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Principal GSI Partner Manager - Accenture (EMEA)](https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733)
   - Location: United Kingdom, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -5541,19 +5613,19 @@
 
 - [Regional Manager, Sales Engineering - Key Accounts (East)](https://careers.datadoghq.com/detail/8284995/?gh_jid=8284995)
   - Location: Connecticut, USA, Remote; Georgia, USA, Remote; Maryland, USA, Remote; Massachusetts, USA, Remote; New Jersey, USA, Remote; New York, USA, Remote; North Carolina, USA, Remote; Pennsylvania, USA, Remote; South Carolina, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Regional Manager, Sales Engineering - Major Accounts (Central)](https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249)
   - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Developer Advocate, OpenTelemetry](https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089)
   - Location: California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-11-25
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -5565,193 +5637,199 @@
 
 - [Senior Partner Manager - Channels (PubSec Distribution)](https://careers.datadoghq.com/detail/8443291/?gh_jid=8443291)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Partner Manager - Channels (PubSec Resellers)](https://careers.datadoghq.com/detail/8438308/?gh_jid=8438308)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - AI Accounts](https://careers.datadoghq.com/detail/8238455/?gh_jid=8238455)
   - Location: California, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - FED](https://careers.datadoghq.com/detail/8144628/?gh_jid=8144628)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242)
   - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279)
   - Location: Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Senior Sales Engineer - Key Accounts (Canada)](https://careers.datadoghq.com/detail/8448180/?gh_jid=8448180)
+  - Location: Ontario, Canada, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Majors](https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689)
   - Location: Mexico, Remote
-  - Updated: 2026-12-07
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Majors (Central)](https://careers.datadoghq.com/detail/8238457/?gh_jid=8238457)
   - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Majors (East)](https://careers.datadoghq.com/detail/7917340/?gh_jid=7917340)
   - Location: New York, USA, Remote
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Majors (UK/Nordics/Netherlands)](https://careers.datadoghq.com/detail/7904634/?gh_jid=7904634)
   - Location: Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - Majors (West)](https://careers.datadoghq.com/detail/8126596/?gh_jid=8126596)
   - Location: California, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709)
   - Location: California, USA, Remote
-  - Updated: 2026-12-03
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240)
-  - Location: Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote
-  - Updated: 2026-11-05
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877)
-  - Location: Illinois, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243)
   - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131404/?gh_jid=7131404)
-  - Location: Chile, Remote
-  - Updated: 2026-11-05
+- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240)
+  - Location: Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495)
-  - Location: Washington, USA, Remote
-  - Updated: 2026-11-05
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363)
-  - Location: North Carolina, USA, Remote; South Carolina, USA, Remote
-  - Updated: 2026-12-10
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024)
-  - Location: California, USA, Remote
-  - Updated: 2026-11-24
+- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877)
+  - Location: Illinois, USA, Remote; Texas, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360)
   - Location: Florida, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495)
+  - Location: Washington, USA, Remote
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131404/?gh_jid=7131404)
+  - Location: Chile, Remote
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363)
+  - Location: North Carolina, USA, Remote; South Carolina, USA, Remote
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024)
+  - Location: California, USA, Remote
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079)
   - Location: Texas, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-11-23
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747)
   - Location: Minnesota, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/6522736/?gh_jid=6522736)
   - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
-  - Updated: 2026-12-09
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/6522720/?gh_jid=6522720)
   - Location: Georgia, USA, Remote; Tennessee, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive ](https://careers.datadoghq.com/detail/8356637/?gh_jid=8356637)
   - Location: Colombia, Remote
-  - Updated: 2026-11-25
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive (DACH)](https://careers.datadoghq.com/detail/5511968/?gh_jid=5511968)
   - Location: Austria, Remote ; Germany, Remote; Poland, Remote
-  - Updated: 2026-11-30
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive (FED)](https://careers.datadoghq.com/detail/8021535/?gh_jid=8021535)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-07
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive - Israel](https://careers.datadoghq.com/detail/7297575/?gh_jid=7297575)
   - Location: Israel, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive (Italy)](https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916)
   - Location: Italy, Remote
-  - Updated: 2026-11-16
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive (SLED)](https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945)
   - Location: California, USA, Remote
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Strategic Account Executive (SLED)](https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034)
   - Location: Texas, USA, Remote
-  - Updated: 2026-11-25
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -6360,19 +6438,19 @@
 
 - [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440)
   - Location: Paris, France
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Customer Success Associate - France](https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140)
   - Location: Dublin, Ireland
-  - Updated: 2026-12-08
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
   - Location: Paris, France
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -6461,14 +6539,14 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
-  - Location: New York, Seattle, South San Francisco HQ
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
-  - Location: Toronto
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
@@ -6491,26 +6569,26 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
-  - Location: Toronto
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681)
   - Location: San Francisco, Seattle, New York City
   - Updated: 2026-11-23
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745)
-  - Location: San Francisco, Seattle, New York City
+- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805)
   - Location: Toronto
+  - Updated: 2026-11-19
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745)
+  - Location: San Francisco, Seattle, New York City
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
@@ -6555,61 +6633,61 @@
 
 - [Associate Customer Success Manager - Boston](https://careers.datadoghq.com/detail/8301102/?gh_jid=8301102)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-12-04
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Front Desk Associate](https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144)
   - Location: Denver, Colorado, USA
-  - Updated: 2026-12-10
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Manager, Internal Product Analytics](https://careers.datadoghq.com/detail/8128810/?gh_jid=8128810)
   - Location: New York, New York, USA
-  - Updated: 2026-11-05
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916)
-  - Location: New York, New York, USA
-  - Updated: 2026-11-30
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)
   - Location: New York, New York, USA; Pittsburgh, Pennsylvania, USA
-  - Updated: 2026-11-09
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916)
+  - Location: New York, New York, USA
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Sales Development Representative - Summer 2027 Graduates (Boston)](https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-11-17
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Sales Development Representative - Summer 2027 Graduates (Denver)](https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486)
   - Location: Denver, Colorado, USA
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking](https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-11-19
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking](https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-11-19
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Enablement Program Associate - Technical Solutions Enablement](https://careers.datadoghq.com/detail/8279776/?gh_jid=8279776)
   - Location: New York, New York, USA
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -6804,7 +6882,7 @@
 
 - [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
   - Location: Madrid, Spain
-  - Updated: 2026-11-05
+  - Updated: 2026-12-11
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
