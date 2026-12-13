@@ -1,28 +1,28 @@
-# Weekly Job Trend Report - 2026-12-12
+# Weekly Job Trend Report - 2026-12-13
 
 ## Summary
 
-- Snapshot window: 2026-12-06 to 2026-12-12
+- Snapshot window: 2026-12-07 to 2026-12-13
 - Snapshot days available: 7
 - Latest total relevant jobs: 1168
-- Change vs first available snapshot: 76
+- Change vs first available snapshot: 69
 
 ## Skill Trend Signals
 
-- Communication: 217 (+10)
-- Sales: 139 (+16)
+- Communication: 217 (+9)
+- Sales: 139 (+15)
 - Project Management: 134 (+6)
-- Python: 101 (+8)
-- SQL: 97 (+4)
+- Python: 101 (+7)
+- SQL: 97 (+3)
 - Operations: 65 (+1)
 - Excel: 59 (+3)
-- Consulting: 54 (+3)
-- CRM: 53 (+5)
-- Engineering: 50 (+1)
+- Consulting: 54 (+2)
+- CRM: 53 (+4)
+- Engineering: 50 (0)
 - Product: 44 (0)
 - Customer Success: 36 (+2)
 - Tableau: 28 (+1)
-- Mandarin: 27 (+3)
+- Mandarin: 27 (+2)
 - LLM: 27 (+4)
 
 ## Job Distribution by Section

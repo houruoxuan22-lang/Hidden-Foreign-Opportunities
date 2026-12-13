@@ -1,4 +1,4 @@
-# Daily Foreign Job Radar - 2026-12-12
+# Daily Foreign Job Radar - 2026-12-13
 
 ## Summary
 
@@ -43,49 +43,49 @@
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -135,67 +135,67 @@
 
 - [Senior Application Engineering, Supply Chain Management Autonomous Suite, Palo Alto](https://jobs.sap.com/en/jobs/744000166782079/senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Principal Machine Learning Engineer, Supply Chain Management Autonomous Suite, Palo Alto](https://jobs.sap.com/en/jobs/744000166781069/principal-machine-learning-engineer-supply-chain-management-autonomous-suite-palo-alto/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [IT Technology Services Senior Specialist (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166752999/it-technology-services-senior-specialist-multiple-positions-available/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [IT Architecture Senior Specialist (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166752359/it-architecture-senior-specialist-multiple-positions-available/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Solution Support Engineer (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166751459/solution-support-engineer-multiple-positions-available/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP iXp Intern – Customer Engagement Advisory](https://jobs.sap.com/en/jobs/744000166739119/sap-ixp-intern-customer-engagement-advisory/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Chief Domain Advisor - AI Advisory EC&O: Engineering, Construction, and Operations](https://jobs.sap.com/en/jobs/744000166736419/chief-domain-advisor-ai-advisory-eco-engineering-construction-and-operations/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Talent Discovery Recruiting Specialist](https://jobs.sap.com/en/jobs/744000166723289/talent-discovery-recruiting-specialist/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP Senior Success Plan Manager (South)](https://jobs.sap.com/en/jobs/744000166723219/sap-senior-success-plan-manager-south/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP NS2 Senior AI & BTP Consultant](https://jobs.sap.com/en/jobs/744000166711343/sap-ns2-senior-ai-btp-consultant/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Expert Adoption Strategy Manager - AI Expertise](https://jobs.sap.com/en/jobs/744000166708209/expert-adoption-strategy-manager-ai-expertise/)
   - Location: China
-  - Updated: 2026-12-12
+  - Updated: 2026-12-13
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
@@ -3576,14 +3576,20 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043)
+- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884)
   - Location: Hybrid
-  - Updated: 2026-12-04
+  - Updated: 2026-12-13
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
 - [Senior Territory Account Executive - Shanghai ](https://boards.greenhouse.io/cloudflare/jobs/8323918?gh_jid=8323918)
   - Location: Distributed
+  - Updated: 2026-12-04
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043)
+  - Location: Hybrid
   - Updated: 2026-12-04
   - Source: greenhouse
   - Status: Listed on official career page at report generation
@@ -3613,12 +3619,6 @@
   - Status: Listed on official career page at report generation
 
 - [Senior Account Executive, Strategic Pursuits - Banking / Social Services, Hong Kong (Based in Singapore)](https://boards.greenhouse.io/cloudflare/jobs/8220063?gh_jid=8220063)
-  - Location: Hybrid
-  - Updated: 2026-10-21
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
-- [Senior Territory Account Executive - China ](https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884)
   - Location: Hybrid
   - Updated: 2026-10-21
   - Source: greenhouse
@@ -3713,15 +3713,15 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
-  - Location: San Francisco, Seattle, Remote
-  - Updated: 2026-12-10
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
   - Location: US-SF, US-Seattle, US-West-Remote
   - Updated: 2026-12-03
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
+  - Location: San Francisco, Seattle, Remote
+  - Updated: 2026-12-10
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
@@ -3869,13 +3869,13 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
@@ -6509,14 +6509,14 @@
 
 #### Stripe
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
@@ -6527,19 +6527,13 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
   - Location: San Francisco, New York City, Seattle
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
   - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
@@ -6547,6 +6541,12 @@
 
 - [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
   - Location: New York, Seattle, South San Francisco HQ
+  - Updated: 2026-11-19
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Status: Listed on official career page at report generation

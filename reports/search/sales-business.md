@@ -1,4 +1,4 @@
-# Sales and Business Development Jobs - 2026-12-12
+# Sales and Business Development Jobs - 2026-12-13
 
 ## Summary
 
@@ -85,15 +85,15 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043)
+- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884)
   - Location: Hybrid
-  - Updated: 2026-12-04
+  - Updated: 2026-12-13
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Senior Territory Account Executive - China ](https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884)
+- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043)
   - Location: Hybrid
-  - Updated: 2026-10-21
+  - Updated: 2026-12-04
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1363,15 +1363,15 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
-  - Location: San Francisco, Seattle, Remote
-  - Updated: 2026-12-10
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
   - Location: US-SF, US-Seattle, US-West-Remote
   - Updated: 2026-12-03
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
+  - Location: San Francisco, Seattle, Remote
+  - Updated: 2026-12-10
   - Source: greenhouse
   - Source type: Unknown source type
 
