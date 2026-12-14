@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-13
+# AI and Data Jobs - 2026-12-14
 
 ## Summary
 
-- Total matching jobs: 153
+- Total matching jobs: 154
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -611,6 +611,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Machine Learning Engineer - INT ABS – API Business Services](https://jobs.sap.com/en/jobs/744000166959669/senior-machine-learning-engineer-int-abs-api-business-services/)
+  - Location: China
+  - Updated: 2026-12-14
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Platform Engineer (f/m/d) for LoB & Industry Content Integration — Data Science (Physical AI)](https://jobs.sap.com/en/jobs/744000155998748/senior-platform-engineer-fmd-for-lob-industry-content-integration-data-science-physical-ai/)
   - Location: China
   - Updated: 2026-10-27
@@ -751,13 +757,13 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-08
   - Source: greenhouse

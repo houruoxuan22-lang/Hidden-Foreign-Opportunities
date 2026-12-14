@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-12-13
+# Internships and Early-career Jobs - 2026-12-14
 
 ## Summary
 
-- Total matching jobs: 215
+- Total matching jobs: 217
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -231,26 +231,26 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)
-  - Location: New York, New York, USA; Pittsburgh, Pennsylvania, USA
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916)
   - Location: New York, New York, USA
   - Updated: 2026-12-11
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
-  - Location: Madrid, Spain
+- [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)
+  - Location: New York, New York, USA; Pittsburgh, Pennsylvania, USA
   - Updated: 2026-12-11
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
   - Location: Paris, France
+  - Updated: 2026-12-11
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
+  - Location: Madrid, Spain
   - Updated: 2026-12-11
   - Source: greenhouse
   - Source type: Unknown source type
@@ -460,6 +460,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [Internship - Project Management and Business Analysis: Global Revenue Operations team (Limited part-time)](https://jobs.sap.com/en/jobs/744000153774261/internship-project-management-and-business-analysis-global-revenue-operations-team-limited-part-time/)
   - Location: China
   - Updated: 2026-10-07
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Internship - Sales & Business Operations at CBO Office F/M](https://jobs.sap.com/en/jobs/744000166969491/internship-sales-business-operations-at-cbo-office-fm/)
+  - Location: China
+  - Updated: 2026-12-14
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -730,6 +736,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [SAP iXp Intern - Concur Customer Marketing](https://jobs.sap.com/en/jobs/744000165311949/sap-ixp-intern-concur-customer-marketing/)
   - Location: China
   - Updated: 2026-12-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Customer Engagement Advisory](https://jobs.sap.com/en/jobs/744000166968375/sap-ixp-intern-customer-engagement-advisory/)
+  - Location: China
+  - Updated: 2026-12-14
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1275,14 +1287,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805)
-  - Location: Toronto
+- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745)
+  - Location: San Francisco, Seattle, New York City
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745)
-  - Location: San Francisco, Seattle, New York City
+- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
