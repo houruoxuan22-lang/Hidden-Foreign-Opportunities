@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-14
+# AI and Data Jobs - 2026-12-15
 
 ## Summary
 
-- Total matching jobs: 154
+- Total matching jobs: 155
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -158,6 +158,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [AI Factory Associate Consultant](https://jobs.sap.com/en/jobs/744000163612109/ai-factory-associate-consultant/)
   - Location: China
   - Updated: 2026-11-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Analyst, Marketing Analytics and Insights](https://jobs.sap.com/en/jobs/744000167291299/analyst-marketing-analytics-and-insights/)
+  - Location: China
+  - Updated: 2026-12-15
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -715,14 +721,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -813,18 +819,18 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
   - Location: Toronto
+  - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
   - Location: New York, Seattle, South San Francisco HQ
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
-  - Location: Toronto
   - Updated: 2026-11-19
   - Source: greenhouse
   - Source type: Unknown source type
@@ -837,7 +843,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
   - Location: Toronto
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 

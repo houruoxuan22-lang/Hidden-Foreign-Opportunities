@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-14
+# Marketing and Communications Jobs - 2026-12-15
 
 ## Summary
 
-- Total matching jobs: 76
+- Total matching jobs: 77
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -88,6 +88,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 - [Academic Partnerships iXp Intern – Digital Marketing & Audience Engagement | Academic Partnerships](https://jobs.sap.com/en/jobs/744000155853300/academic-partnerships-ixp-intern-digital-marketing-audience-engagement-academic-partnerships/)
   - Location: China
   - Updated: 2026-10-16
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Analyst, Marketing Analytics and Insights](https://jobs.sap.com/en/jobs/744000167291299/analyst-marketing-analytics-and-insights/)
+  - Location: China
+  - Updated: 2026-12-15
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -463,13 +469,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-14
+  - Updated: 2026-12-15
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-14
+  - Updated: 2026-12-15
   - Source: swisscham_china
   - Source type: china_local_static
 
