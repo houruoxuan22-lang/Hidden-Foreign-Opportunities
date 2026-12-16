@@ -1,4 +1,4 @@
-# Chicago Jobs - 2026-12-15
+# Chicago Jobs - 2026-12-16
 
 ## Summary
 
@@ -23,7 +23,7 @@ Jobs with Chicago-related location signals.
 
 - [Account Executive Product - Fraud & Risk ](https://stripe.com/jobs/search?gh_jid=8181024)
   - Location: Chicago, Seattle, NYC, San Francisco, Remote 
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -53,7 +53,7 @@ Jobs with Chicago-related location signals.
 
 - [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8287910)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
-  - Updated: 2026-11-20
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -65,7 +65,7 @@ Jobs with Chicago-related location signals.
 
 - [Backend Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=6042172)
   - Location: US-Remote, Chicago, Seattle, San Francisco
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -113,13 +113,13 @@ Jobs with Chicago-related location signals.
 
 - [Deal Pricing Lead](https://stripe.com/jobs/search?gh_jid=8397983)
   - Location: SF, NYC, Seattle, Chicago, Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Design Recruiter](https://stripe.com/jobs/search?gh_jid=8163193)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -135,15 +135,15 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
-  - Updated: 2026-12-08
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
-  - Updated: 2026-12-08
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -161,13 +161,13 @@ Jobs with Chicago-related location signals.
 
 - [Fraud Strategist](https://stripe.com/jobs/search?gh_jid=8112448)
   - Location: Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [GTM Recruiter (Fixed Term)](https://stripe.com/jobs/search?gh_jid=8016504)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-02
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -191,7 +191,7 @@ Jobs with Chicago-related location signals.
 
 - [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690)
   - Location: Chicago, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -209,13 +209,13 @@ Jobs with Chicago-related location signals.
 
 - [Head of Enterprise Sales, Marketplaces](https://stripe.com/jobs/search?gh_jid=8382002)
   - Location: US-Chicago, US-Seattle, US-San Francisco, US-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Head of Enterprise Sales, West](https://stripe.com/jobs/search?gh_jid=8382000)
   - Location: San Francisco, Seattle, Chicago or Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -239,25 +239,25 @@ Jobs with Chicago-related location signals.
 
 - [Indirect Tax Systems Specialist](https://stripe.com/jobs/search?gh_jid=7997359)
   - Location: Seattle, San Francisco, Chicago, New York, Remote
-  - Updated: 2026-11-24
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Integration Engineer (Chicago) ](https://stripe.com/jobs/search?gh_jid=7819426)
   - Location: Chicago, US-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Marketing Strategy & Operations Business Partner, OCMO](https://stripe.com/jobs/search?gh_jid=8329719)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US 
-  - Updated: 2026-12-02
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing](https://stripe.com/jobs/search?gh_jid=8384782)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -293,7 +293,7 @@ Jobs with Chicago-related location signals.
 
 - [Partner Development Manager, Global Networks](https://stripe.com/jobs/search?gh_jid=8415849)
   - Location: US-Remote; US- Chicago; US-Atlanta; US-Seattle; Canada-Toronto; Canada-Remote
-  - Updated: 2026-11-30
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -305,7 +305,7 @@ Jobs with Chicago-related location signals.
 
 - [Partner Development Manager, Link - Payments Partnerships](https://stripe.com/jobs/search?gh_jid=8090126)
   - Location: US-NYC; US-San Francisco; US-Seattle; US-Remote; US- Chicago; US-Atlanta; Canada-Toronto; Canada-Remote
-  - Updated: 2026-12-08
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -329,7 +329,7 @@ Jobs with Chicago-related location signals.
 
 - [Partner Development Manager, Strategic Payment Partnerships](https://stripe.com/jobs/search?gh_jid=8275513)
   - Location: US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -353,7 +353,7 @@ Jobs with Chicago-related location signals.
 
 - [Partner Solutions Engineer, Ecosystem](https://stripe.com/jobs/search?gh_jid=8227563)
   - Location: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -365,7 +365,7 @@ Jobs with Chicago-related location signals.
 
 - [People Process Optimization Specialist](https://stripe.com/jobs/search?gh_jid=8386608)
   - Location: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto
-  - Updated: 2026-12-07
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -395,13 +395,13 @@ Jobs with Chicago-related location signals.
 
 - [Product Manager, Stripe Business Network](https://stripe.com/jobs/search?gh_jid=8414351)
   - Location: NYC, SSF, SEA, Chicago, Toronto, US-Remote
-  - Updated: 2026-11-24
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Product Marketing Manager](https://stripe.com/jobs/search?gh_jid=6348471)
   - Location: San Francisco, New York, Seattle, Chicago, Remote, Toronto
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -413,7 +413,7 @@ Jobs with Chicago-related location signals.
 
 - [Product Marketing Manager, Payments](https://stripe.com/jobs/search?gh_jid=8142770)
   - Location: Remote in the US, Chicago, Toronto
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -425,7 +425,7 @@ Jobs with Chicago-related location signals.
 
 - [Product/Design Recruiter](https://stripe.com/jobs/search?gh_jid=8303870)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-02
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -455,7 +455,7 @@ Jobs with Chicago-related location signals.
 
 - [Recruiting Biz Ops - Business Analyst](https://stripe.com/jobs/search?gh_jid=8404120)
   - Location: US-Remote, Chicago, Atlanta
-  - Updated: 2026-12-10
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -467,7 +467,7 @@ Jobs with Chicago-related location signals.
 
 - [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=8175824)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-10
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -479,7 +479,7 @@ Jobs with Chicago-related location signals.
 
 - [Risk Partnerships Manager, Networks and Acquiring](https://stripe.com/jobs/search?gh_jid=8326098)
   - Location: US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -509,7 +509,7 @@ Jobs with Chicago-related location signals.
 
 - [SaaS Platform and AI Partner Marketing Lead](https://stripe.com/jobs/search?gh_jid=8248507)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -521,7 +521,7 @@ Jobs with Chicago-related location signals.
 
 - [Sales Manager, Billing](https://stripe.com/jobs/search?gh_jid=8326189)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
-  - Updated: 2026-11-23
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -533,19 +533,19 @@ Jobs with Chicago-related location signals.
 
 - [Sales Manager, Enterprise Hunter - Public Sector ](https://stripe.com/jobs/search?gh_jid=8191718)
   - Location: US-Remote, US-Chicago, US-New York, US-San Francisco
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Sales Manager, Product- Fraud & Risk](https://stripe.com/jobs/search?gh_jid=8181036)
   - Location: San Francisco, NYC, Seattle, Chicago, Remote
-  - Updated: 2026-11-24
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Scale Partner Marketing Lead](https://stripe.com/jobs/search?gh_jid=8175627)
   - Location: San Francisco, Seattle, New York, Chicago, Atlanta, Remote in the US
-  - Updated: 2026-11-23
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -557,7 +557,7 @@ Jobs with Chicago-related location signals.
 
 - [Software Engineer, Revenue and Financial Automation](https://stripe.com/jobs/search?gh_jid=8127182)
   - Location: San Francisco, New York City, Seattle, Chicago, US-Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -575,7 +575,7 @@ Jobs with Chicago-related location signals.
 
 - [Specialist Solutions Architect, Tax](https://stripe.com/jobs/search?gh_jid=8090244)
   - Location: Chicago, Atlanta, Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -587,19 +587,19 @@ Jobs with Chicago-related location signals.
 
 - [Staff Product Manager, Enterprise](https://stripe.com/jobs/search?gh_jid=7812856)
   - Location: San Francisco, Seattle, New York, Chicago, Atlanta, Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Staff Product Manager, Mobile](https://stripe.com/jobs/search?gh_jid=8140438)
   - Location: New York City, Toronto, Chicago, EMEA, or Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Business Performance, Central Strategy & Operations](https://stripe.com/jobs/search?gh_jid=8155580)
   - Location: US-Chicago, US-Remote, US-Seattle, US-San Francisco
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -623,13 +623,13 @@ Jobs with Chicago-related location signals.
 
 - [Technical Program Manager, Internal Systems ](https://stripe.com/jobs/search?gh_jid=8223113)
   - Location: New York, New York, Chicago, Atlanta, San Fransisco, US Remote  
-  - Updated: 2026-12-03
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Transaction Fraud Architect](https://stripe.com/jobs/search?gh_jid=8203220)
   - Location: SF-HQ, Chicago, New York, US-Remote
-  - Updated: 2026-11-24
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 

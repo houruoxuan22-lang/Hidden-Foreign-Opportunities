@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-12-15
+# Internships and Early-career Jobs - 2026-12-16
 
 ## Summary
 
-- Total matching jobs: 217
+- Total matching jobs: 219
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -877,6 +877,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP iXp Intern - Solution Advisor](https://jobs.sap.com/en/jobs/744000167408142/sap-ixp-intern-solution-advisor/)
+  - Location: China
+  - Updated: 2026-12-16
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP IXp Intern - Solution Support Engineer - Analytics](https://jobs.sap.com/en/jobs/744000159990859/sap-ixp-intern-solution-support-engineer-analytics/)
   - Location: China
   - Updated: 2026-11-06
@@ -1093,6 +1099,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Student internship - HADR Team](https://jobs.sap.com/en/jobs/744000167395610/student-internship-hadr-team/)
+  - Location: China
+  - Updated: 2026-12-16
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [University Alliance Intern- Singapore](https://jobs.sap.com/en/jobs/744000157749018/university-alliance-intern-singapore/)
   - Location: China
   - Updated: 2026-10-27
@@ -1131,27 +1143,27 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
-  - Updated: 2026-11-19
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
-  - Updated: 2026-11-19
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442)
   - Location: Singapore
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260)
   - Location: Seattle, San Francisco
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1169,13 +1181,13 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Manager, Competitive Programs](https://stripe.com/jobs/search?gh_jid=8175671)
   - Location: NYC, Seattle, SF, Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
   - Location: San Francisco, New York City, Seattle
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1187,7 +1199,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Offensive Security Engineer](https://stripe.com/jobs/search?gh_jid=8233889)
   - Location: US - Remote
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1199,31 +1211,31 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Operations Associate, New Grad (Mexico)](https://stripe.com/jobs/search?gh_jid=7544547)
   - Location: Mexico City, Mexico
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [People Support Associate (Recruitment Coordination)](https://stripe.com/jobs/search?gh_jid=8447243)
   - Location: Bengaluru
-  - Updated: 2026-12-10
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
-  - Location: Toronto
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283)
   - Location: New York, Seattle, South San Francisco HQ
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285)
+  - Location: Toronto
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
   - Location: San Francisco, New York City, Seattle
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1233,39 +1245,39 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681)
-  - Location: San Francisco, Seattle, New York City
-  - Updated: 2026-11-23
+- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
+  - Location: Toronto
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
-  - Location: Toronto
-  - Updated: 2026-11-19
+- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681)
+  - Location: San Francisco, Seattle, New York City
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Program Manager, Competitive Intelligence ](https://stripe.com/jobs/search?gh_jid=8175673)
   - Location: SF, NYC, Seattle, Remote
-  - Updated: 2026-12-02
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Program Manager, Risk Ops Enablement](https://stripe.com/jobs/search?gh_jid=7214197)
   - Location: US-Remote
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867)
-  - Location: London
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130883)
   - Location: Singapore
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867)
+  - Location: London
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1277,25 +1289,25 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Software Engineer, Intern ](https://stripe.com/jobs/search?gh_jid=8130807)
   - Location: Bucharest
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801)
   - Location: Dublin
-  - Updated: 2026-11-23
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805)
-  - Location: Toronto
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745)
   - Location: San Francisco, Seattle, New York City
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805)
+  - Location: Toronto
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -1307,7 +1319,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Tech Operations Associate, New Grad (Mexico)](https://stripe.com/jobs/search?gh_jid=7718947)
   - Location: Mexico City, Mexico
-  - Updated: 2026-11-19
+  - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
