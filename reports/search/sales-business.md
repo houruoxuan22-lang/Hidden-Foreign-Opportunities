@@ -1,8 +1,8 @@
-# Sales and Business Development Jobs - 2026-12-16
+# Sales and Business Development Jobs - 2026-12-17
 
 ## Summary
 
-- Total matching jobs: 270
+- Total matching jobs: 274
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -161,13 +161,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Customer Success Associate](https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779)
   - Location: Tokyo, Japan
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Customer Success Associate](https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716)
   - Location: Tokyo, Japan
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -203,7 +203,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Customer Success Associate - Boston](https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-12-15
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -243,15 +243,15 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876)
-  - Location: Texas, USA, Remote
-  - Updated: 2026-12-11
+- [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886)
+  - Location: Colombia, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886)
-  - Location: Colombia, Remote
-  - Updated: 2026-12-11
+- [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876)
+  - Location: Texas, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -269,7 +269,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Director, Enterprise Sales (Germany)](https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546)
   - Location: Germany, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -281,13 +281,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Director, Enterprise Sales (Public Sector)](https://careers.datadoghq.com/detail/8418986/?gh_jid=8418986)
   - Location: United Kingdom, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Director, Enterprise Sales (SLED)](https://careers.datadoghq.com/detail/8314112/?gh_jid=8314112)
   - Location: District of Columbia, USA, Remote; Georgia, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -299,19 +299,19 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Enterprise Sales Engineer](https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692)
   - Location: Thailand, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Engineer](https://careers.datadoghq.com/detail/8469588/?gh_jid=8469588)
   - Location: Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote
-  - Updated: 2026-12-15
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478)
   - Location: The Netherlands, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -323,13 +323,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Enterprise Sales Engineer - Germany](https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434)
   - Location: Germany, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Engineer - Italy](https://careers.datadoghq.com/detail/8485455/?gh_jid=8485455)
   - Location: Italy, Remote
-  - Updated: 2026-12-14
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -341,13 +341,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Enterprise Sales Engineer - Rockies](https://careers.datadoghq.com/detail/7857714/?gh_jid=7857714)
   - Location: Colorado, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Engineer - SLED](https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903)
   - Location: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -357,39 +357,39 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822)
-  - Location: Georgia, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Enterprise Sales Executive](https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405)
   - Location: Texas, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857)
-  - Location: North Carolina, USA, Remote; Tennessee, USA, Remote
-  - Updated: 2026-12-11
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822)
+  - Location: Georgia, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155)
   - Location: Florida, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138)
-  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
-  - Updated: 2026-12-11
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857)
+  - Location: North Carolina, USA, Remote; Tennessee, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7405834/?gh_jid=7405834)
   - Location: Colombia, Remote
-  - Updated: 2026-12-15
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Enterprise Sales Executive](https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138)
+  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -407,49 +407,49 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Enterprise Sales Executive (FED)](https://careers.datadoghq.com/detail/7421284/?gh_jid=7421284)
   - Location: Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Enterprise Sales Executive (SLED)](https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039)
-  - Location: Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Sales Executive (SLED)](https://careers.datadoghq.com/detail/6379544/?gh_jid=6379544)
   - Location: Washington, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245)
-  - Location: California, USA, Remote
-  - Updated: 2026-12-11
+- [Enterprise Sales Executive (SLED)](https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039)
+  - Location: Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132)
   - Location: District of Columbia, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Major Account Manager](https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958)
-  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Major Account Manager](https://careers.datadoghq.com/detail/7630041/?gh_jid=7630041)
-  - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-11
+- [Enterprise Security Sales Specialist](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245)
+  - Location: California, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Major Account Manager](https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312)
   - Location: Florida, USA, Remote; North Carolina, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Major Account Manager](https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958)
+  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Major Account Manager](https://careers.datadoghq.com/detail/7630041/?gh_jid=7630041)
+  - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -461,7 +461,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Major Account Manager (UK)](https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867)
   - Location: United Kingdom, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -485,7 +485,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Regional Manager, Sales Engineering - Major Accounts (Central)](https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249)
   - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -503,31 +503,31 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Sales Development Representative - Summer 2027 Graduates (Boston)](https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Sales Development Representative - Summer 2027 Graduates (Denver)](https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486)
   - Location: Denver, Colorado, USA
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking](https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking](https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199)
   - Location: Boston, Massachusetts, USA
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - AI Accounts](https://careers.datadoghq.com/detail/8238455/?gh_jid=8238455)
   - Location: California, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -539,19 +539,19 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Sales Engineer - FED](https://careers.datadoghq.com/detail/8144628/?gh_jid=8144628)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242)
-  - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279)
   - Location: Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242)
+  - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -563,25 +563,25 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Sales Engineer - Key Accounts (Canada)](https://careers.datadoghq.com/detail/8448180/?gh_jid=8448180)
   - Location: Ontario, Canada, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - Majors](https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689)
   - Location: Mexico, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - Majors (Central)](https://careers.datadoghq.com/detail/8238457/?gh_jid=8238457)
   - Location: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - Majors (East)](https://careers.datadoghq.com/detail/7917340/?gh_jid=7917340)
   - Location: New York, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -591,15 +591,21 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Senior Sales Engineer - Majors (Germany)](https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835)
+  - Location: Germany, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Senior Sales Engineer - Majors (UK/Nordics/Netherlands)](https://careers.datadoghq.com/detail/7904634/?gh_jid=7904634)
   - Location: Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Sales Engineer - Majors (West)](https://careers.datadoghq.com/detail/8126596/?gh_jid=8126596)
   - Location: California, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -623,84 +629,84 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709)
   - Location: California, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240)
-  - Location: Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877)
-  - Location: Illinois, USA, Remote; Texas, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243)
   - Location: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036)
-  - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-11
+- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877)
+  - Location: Illinois, USA, Remote; Texas, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Senior Security Sales Engineer](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240)
+  - Location: Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/7131404/?gh_jid=7131404)
   - Location: Chile, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495)
   - Location: Washington, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747)
-  - Location: Minnesota, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/6522736/?gh_jid=6522736)
-  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079)
-  - Location: Texas, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/6522720/?gh_jid=6522720)
   - Location: Georgia, USA, Remote; Tennessee, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024)
-  - Location: California, USA, Remote
-  - Updated: 2026-12-11
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363)
-  - Location: North Carolina, USA, Remote; South Carolina, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive](https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360)
   - Location: Florida, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363)
+  - Location: North Carolina, USA, Remote; South Carolina, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/6522736/?gh_jid=6522736)
+  - Location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079)
+  - Location: Texas, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036)
+  - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024)
+  - Location: California, USA, Remote
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747)
+  - Location: Minnesota, USA, Remote
   - Updated: 2026-12-11
   - Source: greenhouse
   - Source type: Unknown source type
@@ -719,49 +725,49 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Strategic Account Executive ](https://careers.datadoghq.com/detail/8356637/?gh_jid=8356637)
   - Location: Colombia, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (DACH)](https://careers.datadoghq.com/detail/5511968/?gh_jid=5511968)
   - Location: Austria, Remote ; Germany, Remote; Poland, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (FED)](https://careers.datadoghq.com/detail/8021535/?gh_jid=8021535)
   - Location: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (Hong Kong Market)](https://careers.datadoghq.com/detail/7442122/?gh_jid=7442122)
   - Location: Singapore, Singapore
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (Italy)](https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916)
   - Location: Italy, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (SLED)](https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034)
   - Location: Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote
-  - Updated: 2026-12-14
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive (SLED)](https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945)
   - Location: California, USA, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
 - [Strategic Account Executive - Israel](https://careers.datadoghq.com/detail/7297575/?gh_jid=7297575)
   - Location: Israel, Remote
-  - Updated: 2026-12-11
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -905,6 +911,12 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Sales Manager](https://jobs.sap.com/en/jobs/744000167590579/sales-manager/)
+  - Location: China
+  - Updated: 2026-12-17
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Sales Ops Business Partner Expert](https://jobs.sap.com/en/jobs/744000152927241/sales-ops-business-partner-expert/)
   - Location: China
   - Updated: 2026-10-02
@@ -1040,6 +1052,12 @@ Jobs related to sales, account management, business development, partnerships, a
 - [SAP iXP - Sales Intern (limited contract)](https://jobs.sap.com/en/jobs/744000157511129/sap-ixp-sales-intern-limited-contract/)
   - Location: China
   - Updated: 2026-10-26
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Sales Development Executive](https://jobs.sap.com/en/jobs/744000167539649/sap-ixp-intern-sales-development-executive/)
+  - Location: China
+  - Updated: 2026-12-17
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1229,6 +1247,12 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Solution Sales Executive - SAP Business Data Cloud (BDC) - AI Expertise](https://jobs.sap.com/en/jobs/744000167573190/senior-solution-sales-executive-sap-business-data-cloud-bdc-ai-expertise/)
+  - Location: Hong Kong
+  - Updated: 2026-12-17
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Solution Sales Expert - HCM/SuccesFactors](https://jobs.sap.com/en/jobs/744000152913650/senior-solution-sales-expert-hcmsuccesfactors/)
   - Location: China
   - Updated: 2026-10-02
@@ -1399,14 +1423,14 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
-  - Location: US-SF, US-Seattle, US-West-Remote
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
+  - Location: San Francisco, Seattle, Remote
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
-  - Location: San Francisco, Seattle, Remote
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
+  - Location: US-SF, US-Seattle, US-West-Remote
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1459,9 +1483,9 @@ Jobs related to sales, account management, business development, partnerships, a
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Product Sales (Terminal), Enterprise Retail ](https://stripe.com/jobs/search?gh_jid=8316059)
+- [Account Executive, Product Sales (Terminal), Enterprise ](https://stripe.com/jobs/search?gh_jid=8316059)
   - Location: US-SF, US-NY, US-Remote
-  - Updated: 2026-12-15
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 

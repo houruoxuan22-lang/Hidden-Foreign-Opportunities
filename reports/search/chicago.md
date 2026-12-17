@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-16
+# Chicago Jobs - 2026-12-17
 
 ## Summary
 
-- Total matching jobs: 104
+- Total matching jobs: 105
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -69,12 +69,6 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Campaign Strategy & Operations Manager](https://stripe.com/jobs/search?gh_jid=7584016)
-  - Location: San Francisco, Seattle, New York, Chicago, Remote in the US
-  - Updated: 2026-11-19
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Commercial Credit Operations Manager](https://stripe.com/jobs/search?gh_jid=8213951)
   - Location: Chicago, Atlanta, US-Remote, Toronto 
   - Updated: 2026-11-19
@@ -129,19 +123,25 @@ Jobs with Chicago-related location signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Event Strategy & Operations Manager](https://stripe.com/jobs/search?gh_jid=7584016)
+  - Location: San Francisco, Seattle, New York, Chicago, Remote in the US
+  - Updated: 2026-12-16
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Executive Compensation Business Partner](https://stripe.com/jobs/search?gh_jid=8036761)
   - Location: Chicago, Atlanta, US-Remote
   - Updated: 2026-08-18
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
@@ -162,6 +162,12 @@ Jobs with Chicago-related location signals.
 - [Fraud Strategist](https://stripe.com/jobs/search?gh_jid=8112448)
   - Location: Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956)
+  - Location: Chicago, Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
