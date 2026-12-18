@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-17
+# Marketing and Communications Jobs - 2026-12-18
 
 ## Summary
 
-- Total matching jobs: 78
+- Total matching jobs: 79
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -195,6 +195,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8499408)
+  - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
+  - Updated: 2026-12-17
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8287910)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
   - Updated: 2026-12-15
@@ -261,13 +267,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
@@ -475,13 +481,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-17
+  - Updated: 2026-12-18
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-17
+  - Updated: 2026-12-18
   - Source: swisscham_china
   - Source type: china_local_static
 

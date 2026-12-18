@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-17
+# AI and Data Jobs - 2026-12-18
 
 ## Summary
 
-- Total matching jobs: 162
+- Total matching jobs: 166
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -35,7 +35,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Manager, Internal Product Analytics](https://careers.datadoghq.com/detail/8128810/?gh_jid=8128810)
   - Location: New York, New York, USA
-  - Updated: 2026-12-16
+  - Updated: 2026-12-17
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -71,7 +71,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Senior Sales Engineer - AI Accounts](https://careers.datadoghq.com/detail/8238455/?gh_jid=8238455)
   - Location: California, USA, Remote
-  - Updated: 2026-12-16
+  - Updated: 2026-12-17
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -218,6 +218,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Data and Applied Science Associate](https://jobs.sap.com/en/jobs/744000165683249/data-and-applied-science-associate/)
   - Location: China
   - Updated: 2026-12-07
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Data and Applied Science Expert (f/m/d) for Agentic Engineering](https://jobs.sap.com/en/jobs/744000167734964/data-and-applied-science-expert-fmd-for-agentic-engineering/)
+  - Location: China
+  - Updated: 2026-12-18
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -713,6 +719,18 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Solution Sales Executive - AI Expertise - Finance and Spend Management](https://jobs.sap.com/en/jobs/744000167797599/solution-sales-executive-ai-expertise-finance-and-spend-management/)
+  - Location: China
+  - Updated: 2026-12-18
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Solution Sales Executive - AI Expertise - SuccessFactors](https://jobs.sap.com/en/jobs/744000167797519/solution-sales-executive-ai-expertise-successfactors/)
+  - Location: China
+  - Updated: 2026-12-18
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Sr Site Reliability Eng. Specialist - Business AI Platform team](https://jobs.sap.com/en/jobs/744000164088569/sr-site-reliability-eng-specialist-business-ai-platform-team/)
   - Location: China
   - Updated: 2026-11-29
@@ -726,6 +744,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source type: china_company_career
 
 ### Stripe
+
+- [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8499408)
+  - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
+  - Updated: 2026-12-17
+  - Source: greenhouse
+  - Source type: Unknown source type
 
 - [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8287910)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
@@ -805,13 +829,13 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
