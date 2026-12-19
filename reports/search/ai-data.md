@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-18
+# AI and Data Jobs - 2026-12-19
 
 ## Summary
 
-- Total matching jobs: 166
+- Total matching jobs: 169
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -671,6 +671,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Solution Sales Executive - AI expertis](https://jobs.sap.com/en/jobs/744000167978338/senior-solution-sales-executive-ai-expertis/)
+  - Location: China
+  - Updated: 2026-12-19
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Solution Sales Executive - SAP Business Data Cloud (BDC) - AI Expertise](https://jobs.sap.com/en/jobs/744000167573190/senior-solution-sales-executive-sap-business-data-cloud-bdc-ai-expertise/)
   - Location: Hong Kong
   - Updated: 2026-12-17
@@ -704,6 +710,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000163975062/services-senior-account-executive-ai-expertise/)
   - Location: China
   - Updated: 2026-11-27
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Sr Account Executive - AI Expertis](https://jobs.sap.com/en/jobs/744000167978119/services-sr-account-executive-ai-expertis/)
+  - Location: China
+  - Updated: 2026-12-19
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -829,13 +841,13 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851)
+- [Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=7747640)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-12-15
   - Source: greenhouse
@@ -859,6 +871,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Head of AI Startups, EMEA](https://stripe.com/jobs/search?gh_jid=8299649)
+  - Location: Dublin, London, Paris, Berlin, Sweden (Remote)
+  - Updated: 2026-12-18
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Internal Audit Data Analytics Lead](https://stripe.com/jobs/search?gh_jid=8026689)
   - Location: Toronto, New York, San Francisco, Atlanta, Seattle 
   - Updated: 2026-10-29
@@ -877,14 +895,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
-  - Location: San Francisco, New York City, Seattle
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
