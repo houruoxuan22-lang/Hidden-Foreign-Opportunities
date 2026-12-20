@@ -1,4 +1,4 @@
-# Internships and Early-career Jobs - 2026-12-19
+# Internships and Early-career Jobs - 2026-12-20
 
 ## Summary
 
@@ -43,13 +43,13 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417)
+- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397)
   - Location: Hybrid
   - Updated: 2026-12-18
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397)
+- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417)
   - Location: Hybrid
   - Updated: 2026-12-18
   - Source: greenhouse
@@ -1167,14 +1167,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
-  - Location: New York, Seattle, South San Francisco HQ
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287)
-  - Location: Toronto
+- [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291)
+  - Location: New York, Seattle, South San Francisco HQ
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1215,14 +1215,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
-  - Location: San Francisco, New York City, Seattle
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type

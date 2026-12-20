@@ -1,8 +1,8 @@
-# Sales and Business Development Jobs - 2026-12-19
+# Sales and Business Development Jobs - 2026-12-20
 
 ## Summary
 
-- Total matching jobs: 284
+- Total matching jobs: 285
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -1003,7 +1003,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [SAP Concur- Senior Solution Sales Executive, Nationals(West Region)](https://jobs.sap.com/en/jobs/744000167992539/sap-concur-senior-solution-sales-executive-nationals-west-region/)
   - Location: China
-  - Updated: 2026-12-19
+  - Updated: 2026-12-20
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1285,7 +1285,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Solution Sales Executive - AI expertis](https://jobs.sap.com/en/jobs/744000167978338/senior-solution-sales-executive-ai-expertis/)
   - Location: China
-  - Updated: 2026-12-19
+  - Updated: 2026-12-20
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Solution Sales Executive - SAP Business Data Cloud (BDC) - AI Expertise](https://jobs.sap.com/en/jobs/744000168000539/senior-solution-sales-executive-sap-business-data-cloud-bdc-ai-expertise/)
+  - Location: Hong Kong
+  - Updated: 2026-12-20
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1351,7 +1357,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Services Sr Account Executive - AI Expertis](https://jobs.sap.com/en/jobs/744000167978119/services-sr-account-executive-ai-expertis/)
   - Location: China
-  - Updated: 2026-12-19
+  - Updated: 2026-12-20
   - Source: sap_careers
   - Source type: china_company_career
 

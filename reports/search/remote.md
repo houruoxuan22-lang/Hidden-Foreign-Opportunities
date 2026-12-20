@@ -1,4 +1,4 @@
-# Remote Jobs - 2026-12-19
+# Remote Jobs - 2026-12-20
 
 ## Summary
 
@@ -1213,7 +1213,7 @@ Jobs with remote or distributed work signals.
 
 - [Application Engineer - SAP Fieldglass](https://jobs.sap.com/en/jobs/744000167958749/application-engineer-sap-fieldglass/)
   - Location: China
-  - Updated: 2026-12-19
+  - Updated: 2026-12-20
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3469,15 +3469,15 @@ Jobs with remote or distributed work signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Deal Strategist](https://stripe.com/jobs/search?gh_jid=8387814)
-  - Location: US Remote
-  - Updated: 2026-12-16
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Deal Strategist](https://stripe.com/jobs/search?gh_jid=7958150)
   - Location: US-Remote
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Deal Strategist](https://stripe.com/jobs/search?gh_jid=8387814)
+  - Location: US Remote
+  - Updated: 2026-12-16
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -4999,14 +4999,14 @@ Jobs with remote or distributed work signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7377101)
-  - Location: Seattle, WA, Remote-US
+- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7917880)
+  - Location: Remote - US
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7917880)
-  - Location: Remote - US
+- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7377101)
+  - Location: Seattle, WA, Remote-US
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
