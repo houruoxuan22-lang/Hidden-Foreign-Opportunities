@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-21
+# Chicago Jobs - 2026-12-22
 
 ## Summary
 
-- Total matching jobs: 106
+- Total matching jobs: 107
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -71,7 +71,7 @@ Jobs with Chicago-related location signals.
 
 - [Backend Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=6042172)
   - Location: US-Remote, Chicago, Seattle, San Francisco
-  - Updated: 2026-12-15
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -112,8 +112,8 @@ Jobs with Chicago-related location signals.
   - Source type: Unknown source type
 
 - [Deal Pricing Lead](https://stripe.com/jobs/search?gh_jid=8397983)
-  - Location: SF, NYC, Seattle, Chicago, Remote
-  - Updated: 2026-12-15
+  - Location: Chicago, Remote
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -413,7 +413,7 @@ Jobs with Chicago-related location signals.
 
 - [Product Marketing Manager](https://stripe.com/jobs/search?gh_jid=6348471)
   - Location: San Francisco, New York, Seattle, Chicago, Remote, Toronto
-  - Updated: 2026-12-15
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 
@@ -438,6 +438,12 @@ Jobs with Chicago-related location signals.
 - [Product/Design Recruiter](https://stripe.com/jobs/search?gh_jid=8303870)
   - Location: Chicago, Atlanta, US-Remote, Toro
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Program Manager, Commercial Solutions (Product Integration)](https://stripe.com/jobs/search?gh_jid=8279867)
+  - Location: SF, NYC, Seattle, Chicago, Remote
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 

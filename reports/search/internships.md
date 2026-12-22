@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-12-21
+# Internships and Early-career Jobs - 2026-12-22
 
 ## Summary
 
-- Total matching jobs: 225
+- Total matching jobs: 226
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -255,14 +255,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
-  - Location: Paris, France
+- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
+  - Location: Madrid, Spain
   - Updated: 2026-12-17
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161)
-  - Location: Madrid, Spain
+- [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
+  - Location: Paris, France
   - Updated: 2026-12-17
   - Source: greenhouse
   - Source type: Unknown source type
@@ -514,6 +514,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 - [Partner Support Specialist Intern](https://jobs.sap.com/en/jobs/744000159713949/partner-support-specialist-intern/)
   - Location: China
   - Updated: 2026-11-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Program Manager with ABAP and AI](https://jobs.sap.com/en/jobs/744000168454055/program-manager-with-abap-and-ai/)
+  - Location: China
+  - Updated: 2026-12-22
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1221,14 +1227,14 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
-  - Location: San Francisco, New York City, Seattle
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1269,13 +1275,19 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
+  - Location: Toronto
+  - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
   - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
+- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
   - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
@@ -1283,12 +1295,6 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681)
   - Location: San Francisco, Seattle, New York City
-  - Updated: 2026-12-15
-  - Source: greenhouse
-  - Source type: Unknown source type
-
-- [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683)
-  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
@@ -1301,7 +1307,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [Program Manager, Risk Ops Enablement](https://stripe.com/jobs/search?gh_jid=7214197)
   - Location: US-Remote
-  - Updated: 2026-12-15
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 
