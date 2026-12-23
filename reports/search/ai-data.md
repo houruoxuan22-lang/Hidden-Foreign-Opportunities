@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-22
+# AI and Data Jobs - 2026-12-23
 
 ## Summary
 
-- Total matching jobs: 173
+- Total matching jobs: 178
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -365,6 +365,18 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Partner Management Senior Specialist - AI Expertise](https://jobs.sap.com/en/jobs/744000168681859/partner-management-senior-specialist-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Partner Management Senior Specialist - AI Expertise](https://jobs.sap.com/en/jobs/744000168681789/partner-management-senior-specialist-ai-expertise/)
+  - Location: Shanghai, China
+  - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Physical Security Specialist - Data Center Security Operations (m/d/f)](https://jobs.sap.com/en/jobs/744000160667409/physical-security-specialist-data-center-security-operations-mdf/)
   - Location: China
   - Updated: 2026-11-10
@@ -572,6 +584,18 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [SAP NS2 Senior AI Consultant Specialist](https://jobs.sap.com/en/jobs/744000160296499/sap-ns2-senior-ai-consultant-specialist/)
   - Location: China
   - Updated: 2026-11-09
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168680744/senior-account-executive-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Account Executive - Life Science - AI Expertise](https://jobs.sap.com/en/jobs/744000168682080/senior-account-executive-life-science-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -886,6 +910,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Forward Deployed AI Accelerator, Sales Development](https://stripe.com/jobs/search?gh_jid=8055930)
   - Location: Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada
   - Updated: 2026-11-03
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Forward-Deployed AI Accelerator (FDA)](https://stripe.com/jobs/search?gh_jid=8506653)
+  - Location: Seattle, San Francisco, Remote
+  - Updated: 2026-12-22
   - Source: greenhouse
   - Source type: Unknown source type
 

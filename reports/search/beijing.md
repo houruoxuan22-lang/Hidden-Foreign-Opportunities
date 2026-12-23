@@ -1,8 +1,8 @@
-# Beijing Jobs - 2026-12-22
+# Beijing Jobs - 2026-12-23
 
 ## Summary
 
-- Total matching jobs: 12
+- Total matching jobs: 15
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -63,15 +63,33 @@ Jobs with Beijing-related location signals.
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Partner Management Senior Specialist - AI Expertise](https://jobs.sap.com/en/jobs/744000168681859/partner-management-senior-specialist-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP Student Training & Rotation Program(VT/STAR) Intern (IT Services) - 2028 Graduates](https://jobs.sap.com/en/jobs/744000154915259/sap-student-training-rotation-program-vtstar-intern-it-services-2028-graduates/)
   - Location: Beijing, China
   - Updated: 2026-10-12
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168680744/senior-account-executive-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Account Executive - Auto](https://jobs.sap.com/job/Beijing-Senior-Account-Executive-Auto-100016/1394371033/)
   - Location: Beijing, China
   - Updated: 2026-09-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Account Executive - Life Science - AI Expertise](https://jobs.sap.com/en/jobs/744000168682080/senior-account-executive-life-science-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-23
   - Source: sap_careers
   - Source type: china_company_career
 
