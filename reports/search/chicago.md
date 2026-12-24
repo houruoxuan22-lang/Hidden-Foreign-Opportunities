@@ -1,8 +1,8 @@
-# Chicago Jobs - 2026-12-23
+# Chicago Jobs - 2026-12-24
 
 ## Summary
 
-- Total matching jobs: 107
+- Total matching jobs: 108
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -258,6 +258,12 @@ Jobs with Chicago-related location signals.
 - [Integration Engineer (Chicago) ](https://stripe.com/jobs/search?gh_jid=7819426)
   - Location: Chicago, US-Remote
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Marketing Operations, Events Program Manager](https://stripe.com/jobs/search?gh_jid=8501492)
+  - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
+  - Updated: 2026-12-23
   - Source: greenhouse
   - Source type: Unknown source type
 

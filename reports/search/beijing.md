@@ -1,8 +1,8 @@
-# Beijing Jobs - 2026-12-23
+# Beijing Jobs - 2026-12-24
 
 ## Summary
 
-- Total matching jobs: 15
+- Total matching jobs: 16
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -90,6 +90,12 @@ Jobs with Beijing-related location signals.
 - [Senior Account Executive - Life Science - AI Expertise](https://jobs.sap.com/en/jobs/744000168682080/senior-account-executive-life-science-ai-expertise/)
   - Location: Beijing, China
   - Updated: 2026-12-23
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-24
   - Source: sap_careers
   - Source type: china_company_career
 

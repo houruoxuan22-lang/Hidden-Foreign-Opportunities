@@ -1,20 +1,20 @@
-# Searchable Job Reports - 2026-12-23
+# Searchable Job Reports - 2026-12-24
 
 This folder contains filtered job reports generated from `data/jobs.json`.
 
 ## Quick Filters
 
-- [Mainland China Foreign Employer Jobs](mainland-china.md) - 590 jobs
+- [Mainland China Foreign Employer Jobs](mainland-china.md) - 599 jobs
 - [Shanghai Jobs](shanghai.md) - 33 jobs
-- [Beijing Jobs](beijing.md) - 15 jobs
+- [Beijing Jobs](beijing.md) - 16 jobs
 - [Shenzhen Jobs](shenzhen.md) - 2 jobs
 - [Chengdu Jobs](chengdu.md) - 3 jobs
-- [Chicago Jobs](chicago.md) - 107 jobs
+- [Chicago Jobs](chicago.md) - 108 jobs
 - [Internships and Early-career Jobs](internships.md) - 227 jobs
-- [Sales and Business Development Jobs](sales-business.md) - 295 jobs
-- [Marketing and Communications Jobs](marketing.md) - 79 jobs
-- [AI and Data Jobs](ai-data.md) - 178 jobs
-- [Remote Jobs](remote.md) - 851 jobs
+- [Sales and Business Development Jobs](sales-business.md) - 301 jobs
+- [Marketing and Communications Jobs](marketing.md) - 80 jobs
+- [AI and Data Jobs](ai-data.md) - 182 jobs
+- [Remote Jobs](remote.md) - 852 jobs
 
 ## How to use
 

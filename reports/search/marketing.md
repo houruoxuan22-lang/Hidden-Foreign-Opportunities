@@ -1,8 +1,8 @@
-# Marketing and Communications Jobs - 2026-12-23
+# Marketing and Communications Jobs - 2026-12-24
 
 ## Summary
 
-- Total matching jobs: 79
+- Total matching jobs: 80
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -345,6 +345,12 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
   - Source: greenhouse
   - Source type: Unknown source type
 
+- [Marketing Operations, Events Program Manager](https://stripe.com/jobs/search?gh_jid=8501492)
+  - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US
+  - Updated: 2026-12-23
+  - Source: greenhouse
+  - Source type: Unknown source type
+
 - [Marketing Strategy & Operations Business Partner, OCMO](https://stripe.com/jobs/search?gh_jid=8329719)
   - Location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US 
   - Updated: 2026-12-15
@@ -481,13 +487,13 @@ Jobs related to marketing, communications, brand, content, events, PR, and growt
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 

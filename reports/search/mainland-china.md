@@ -1,8 +1,8 @@
-# Mainland China Foreign Employer Jobs - 2026-12-23
+# Mainland China Foreign Employer Jobs - 2026-12-24
 
 ## Summary
 
-- Total matching jobs: 590
+- Total matching jobs: 599
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -1473,6 +1473,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [S/4HANA Public Cloud Solution Advisor Senior Specialist - AI Expertise (T3)](https://jobs.sap.com/en/jobs/744000168855390/s4hana-public-cloud-solution-advisor-senior-specialist-ai-expertise-t3/)
+  - Location: China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Sales Account Executive Expert - Large Enterprise Accounts](https://jobs.sap.com/en/jobs/744000159295908/sales-account-executive-expert-large-enterprise-accounts/)
   - Location: China
   - Updated: 2026-11-03
@@ -1530,6 +1536,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [SAP Academy for Product & Engineering](https://jobs.sap.com/en/jobs/744000159905359/sap-academy-for-product-engineering/)
   - Location: China
   - Updated: 2026-11-06
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000168851359/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
+  - Location: Dalian, China
+  - Updated: 2026-12-24
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2529,6 +2541,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Account Executive](https://jobs.sap.com/en/jobs/744000168839011/senior-account-executive/)
+  - Location: China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Account Executive](https://jobs.sap.com/en/jobs/744000166957949/senior-account-executive/)
   - Location: China
   - Updated: 2026-12-14
@@ -2595,6 +2613,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Account Executive - Automotive](https://jobs.sap.com/en/jobs/744000168844359/senior-account-executive-automotive/)
+  - Location: China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Account Executive - Corporate Field - Public Services - Northeast](https://jobs.sap.com/en/jobs/744000166682327/senior-account-executive-corporate-field-public-services-northeast/)
   - Location: China
   - Updated: 2026-12-11
@@ -2622,6 +2646,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Senior Account Executive - Corporate Field - Public Services - Northeast](https://jobs.sap.com/en/jobs/744000166678031/senior-account-executive-corporate-field-public-services-northeast/)
   - Location: China
   - Updated: 2026-12-11
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Account Executive - Corporate Strategic Sales](https://jobs.sap.com/en/jobs/744000168839726/senior-account-executive-corporate-strategic-sales/)
+  - Location: China
+  - Updated: 2026-12-24
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2820,6 +2850,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Senior Consultant - Python, MLops, Agentic AI](https://jobs.sap.com/en/jobs/744000156350554/senior-consultant-python-mlops-agentic-ai/)
   - Location: China
   - Updated: 2026-10-20
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Consultant, Defense & Security | Public Services Global Practice](https://jobs.sap.com/en/jobs/744000168855074/senior-consultant-defense-security-public-services-global-practice/)
+  - Location: China
+  - Updated: 2026-12-24
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3060,6 +3096,24 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Services Senior Account Executive - (AI Expertise)](https://jobs.sap.com/en/jobs/744000163974860/services-senior-account-executive-ai-expertise/)
   - Location: China
   - Updated: 2026-11-27
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851289/services-senior-account-executive-ai-expertise/)
+  - Location: Taiwan
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851269/services-senior-account-executive-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-24
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3469,13 +3523,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3499,13 +3553,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3517,13 +3571,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3535,7 +3589,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3547,7 +3601,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-23
+  - Updated: 2026-12-24
   - Source: swisscham_china
   - Source type: china_local_static
 

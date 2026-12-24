@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-23
+# AI and Data Jobs - 2026-12-24
 
 ## Summary
 
-- Total matching jobs: 178
+- Total matching jobs: 182
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -455,6 +455,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [S/4HANA Public Cloud Solution Advisor Senior Specialist - AI Expertise (T3)](https://jobs.sap.com/en/jobs/744000168855390/s4hana-public-cloud-solution-advisor-senior-specialist-ai-expertise-t3/)
+  - Location: China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Sales Development Supervisor (AI Expertise)](https://jobs.sap.com/en/jobs/744000167404515/sales-development-supervisor-ai-expertise/)
   - Location: China
   - Updated: 2026-12-16
@@ -743,6 +749,24 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
+  - Location: Beijing, China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851289/services-senior-account-executive-ai-expertise/)
+  - Location: Taiwan
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851269/services-senior-account-executive-ai-expertise/)
+  - Location: China
+  - Updated: 2026-12-24
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000163976734/services-senior-account-executive-ai-expertise/)
   - Location: China
   - Updated: 2026-11-27
@@ -949,14 +973,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
-  - Location: Toronto
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074)
-  - Location: San Francisco, New York City, Seattle
+- [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
