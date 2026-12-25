@@ -1,8 +1,8 @@
-# Shanghai Jobs - 2026-12-24
+# Shanghai Jobs - 2026-12-25
 
 ## Summary
 
-- Total matching jobs: 33
+- Total matching jobs: 34
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -123,6 +123,12 @@ Jobs with Shanghai-related location signals.
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud](https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/)
+  - Location: Shanghai, China
+  - Updated: 2026-12-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP Student Training & Rotation Program(VT/STAR) Intern (Application Engineer) - 2028 Graduates](https://jobs.sap.com/job/Shanghai-SAP-Student-Training-&-Rotation-Program%28VTSTAR%29-Intern-%28Application-Engineer%29-2028-Graduates-201203/1437529633/)
   - Location: Shanghai, China
   - Updated: 2026-09-23
@@ -169,13 +175,13 @@ Jobs with Shanghai-related location signals.
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -193,13 +199,13 @@ Jobs with Shanghai-related location signals.
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -211,6 +217,6 @@ Jobs with Shanghai-related location signals.
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: swisscham_china
   - Source type: china_local_static

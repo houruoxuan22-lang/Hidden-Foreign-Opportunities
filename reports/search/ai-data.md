@@ -1,4 +1,4 @@
-# AI and Data Jobs - 2026-12-24
+# AI and Data Jobs - 2026-12-25
 
 ## Summary
 
@@ -457,7 +457,7 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [S/4HANA Public Cloud Solution Advisor Senior Specialist - AI Expertise (T3)](https://jobs.sap.com/en/jobs/744000168855390/s4hana-public-cloud-solution-advisor-senior-specialist-ai-expertise-t3/)
   - Location: China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -751,19 +751,19 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
   - Location: Beijing, China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: sap_careers
   - Source type: china_company_career
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851289/services-senior-account-executive-ai-expertise/)
   - Location: Taiwan
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: sap_careers
   - Source type: china_company_career
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851269/services-senior-account-executive-ai-expertise/)
   - Location: China
-  - Updated: 2026-12-24
+  - Updated: 2026-12-25
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -997,14 +997,14 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
-  - Location: Toronto
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
+  - Location: San Francisco, New York City, Seattle
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
-  - Location: San Francisco, New York City, Seattle
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
+  - Location: Toronto
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type

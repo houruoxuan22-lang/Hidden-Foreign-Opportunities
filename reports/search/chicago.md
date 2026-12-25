@@ -1,4 +1,4 @@
-# Chicago Jobs - 2026-12-24
+# Chicago Jobs - 2026-12-25
 
 ## Summary
 
@@ -179,7 +179,7 @@ Jobs with Chicago-related location signals.
 
 - [GTM Recruiter (Fixed Term)](https://stripe.com/jobs/search?gh_jid=8016504)
   - Location: Chicago, Atlanta, US-Remote, Toro
-  - Updated: 2026-12-15
+  - Updated: 2026-12-24
   - Source: greenhouse
   - Source type: Unknown source type
 
