@@ -1,4 +1,4 @@
-# Internships and Early-career Jobs - 2026-12-25
+# Internships and Early-career Jobs - 2026-12-26
 
 ## Summary
 
@@ -909,7 +909,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud](https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 

@@ -1,4 +1,4 @@
-# Beijing Jobs - 2026-12-25
+# Beijing Jobs - 2026-12-26
 
 ## Summary
 
@@ -95,7 +95,7 @@ Jobs with Beijing-related location signals.
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
   - Location: Beijing, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 

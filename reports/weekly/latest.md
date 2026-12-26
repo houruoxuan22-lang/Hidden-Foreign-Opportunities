@@ -1,11 +1,11 @@
-# Weekly Job Trend Report - 2026-12-25
+# Weekly Job Trend Report - 2026-12-26
 
 ## Summary
 
-- Snapshot window: 2026-12-19 to 2026-12-25
+- Snapshot window: 2026-12-20 to 2026-12-26
 - Snapshot days available: 7
 - Latest total relevant jobs: 1282
-- Change vs first available snapshot: 49
+- Change vs first available snapshot: 48
 
 ## Skill Trend Signals
 

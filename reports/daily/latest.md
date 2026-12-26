@@ -1,4 +1,4 @@
-# Daily Foreign Job Radar - 2026-12-25
+# Daily Foreign Job Radar - 2026-12-26
 
 ## Summary
 
@@ -43,49 +43,49 @@
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -135,73 +135,73 @@
 
 - [Senior Account Executive](https://jobs.sap.com/en/jobs/744000168890029/senior-account-executive/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP Services Sales Expert, ID Sales Retail (f/m/d)](https://jobs.sap.com/en/jobs/744000168872828/sap-services-sales-expert-id-sales-retail-fmd/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP Services Account Associate, ID Sales Retail (f/m/d)](https://jobs.sap.com/en/jobs/744000168872748/sap-services-account-associate-id-sales-retail-fmd/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Business Processes Senior Consultant](https://jobs.sap.com/en/jobs/744000168860146/business-processes-senior-consultant/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud](https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/)
   - Location: Shanghai, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Senior Consultant, Defense & Security | Public Services Global Practice](https://jobs.sap.com/en/jobs/744000168855074/senior-consultant-defense-security-public-services-global-practice/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [S/4HANA Public Cloud Solution Advisor Senior Specialist - AI Expertise (T3)](https://jobs.sap.com/en/jobs/744000168855390/s4hana-public-cloud-solution-advisor-senior-specialist-ai-expertise-t3/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000168851359/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
   - Location: Dalian, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
   - Location: Beijing, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851289/services-senior-account-executive-ai-expertise/)
   - Location: Taiwan
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851269/services-senior-account-executive-ai-expertise/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [Senior Account Executive - Automotive](https://jobs.sap.com/en/jobs/744000168844359/senior-account-executive-automotive/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 

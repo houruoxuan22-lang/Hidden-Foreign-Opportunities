@@ -1,4 +1,4 @@
-# Remote Jobs - 2026-12-25
+# Remote Jobs - 2026-12-26
 
 ## Summary
 

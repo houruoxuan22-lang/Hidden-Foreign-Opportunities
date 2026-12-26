@@ -1,4 +1,4 @@
-# Sales and Business Development Jobs - 2026-12-25
+# Sales and Business Development Jobs - 2026-12-26
 
 ## Summary
 
@@ -1189,13 +1189,13 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [SAP Services Account Associate, ID Sales Retail (f/m/d)](https://jobs.sap.com/en/jobs/744000168872748/sap-services-account-associate-id-sales-retail-fmd/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
 - [SAP Services Sales Expert, ID Sales Retail (f/m/d)](https://jobs.sap.com/en/jobs/744000168872828/sap-services-sales-expert-id-sales-retail-fmd/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1219,7 +1219,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Account Executive](https://jobs.sap.com/en/jobs/744000168890029/senior-account-executive/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1297,7 +1297,7 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Senior Account Executive - Automotive](https://jobs.sap.com/en/jobs/744000168844359/senior-account-executive-automotive/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1429,19 +1429,19 @@ Jobs related to sales, account management, business development, partnerships, a
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851349/services-senior-account-executive-ai-expertise/)
   - Location: Beijing, China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851289/services-senior-account-executive-ai-expertise/)
   - Location: Taiwan
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
 - [Services Senior Account Executive - AI Expertise](https://jobs.sap.com/en/jobs/744000168851269/services-senior-account-executive-ai-expertise/)
   - Location: China
-  - Updated: 2026-12-25
+  - Updated: 2026-12-26
   - Source: sap_careers
   - Source type: china_company_career
 
