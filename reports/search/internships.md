@@ -1,4 +1,4 @@
-# Internships and Early-career Jobs - 2026-12-26
+# Internships and Early-career Jobs - 2026-12-27
 
 ## Summary
 
@@ -49,13 +49,13 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417)
+- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397)
   - Location: Hybrid
   - Updated: 2026-12-18
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397)
+- [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417)
   - Location: Hybrid
   - Updated: 2026-12-18
   - Source: greenhouse
@@ -909,7 +909,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud](https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/)
   - Location: Shanghai, China
-  - Updated: 2026-12-26
+  - Updated: 2026-12-27
   - Source: sap_careers
   - Source type: china_company_career
 
