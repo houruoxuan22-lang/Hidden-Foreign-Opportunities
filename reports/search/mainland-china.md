@@ -1,8 +1,8 @@
-# Mainland China Foreign Employer Jobs - 2026-12-28
+# Mainland China Foreign Employer Jobs - 2026-12-29
 
 ## Summary
 
-- Total matching jobs: 605
+- Total matching jobs: 616
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -468,6 +468,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Business Processes Senior Consultant (f/m/d) - Procurement Solution & AI Innovation](https://jobs.sap.com/en/jobs/744000158829159/business-processes-senior-consultant-fmd-procurement-solution-ai-innovation/)
   - Location: China
   - Updated: 2026-11-02
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Business Processes Senior Consultant (multiple positions available)](https://jobs.sap.com/en/jobs/744000169128719/business-processes-senior-consultant-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1443,6 +1449,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - Poland (Hybrid)](https://jobs.sap.com/en/jobs/744000169193979/project-manager-pm-sap-next-gen-academy-for-services-adoption-poland-hybrid/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Project Manager (PM) - SAP Next Gen - Academy for Services & Adoption - Saudi Arabia (Hybrid)](https://jobs.sap.com/en/jobs/744000166421665/project-manager-pm-sap-next-gen-academy-for-services-adoption-saudi-arabia-hybrid/)
   - Location: China
   - Updated: 2026-12-10
@@ -1530,6 +1542,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Sales Manager](https://jobs.sap.com/en/jobs/744000167590579/sales-manager/)
   - Location: China
   - Updated: 2026-12-17
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Sales Operations Business Partner Senior Specialist (multiple positions available)](https://jobs.sap.com/en/jobs/744000169128529/sales-operations-business-partner-senior-specialist-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1734,6 +1752,24 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [SAP Concur- Senior Solution Sales Executive, Nationals(West Region)](https://jobs.sap.com/en/jobs/744000165310180/sap-concur-senior-solution-sales-executive-nationals-west-region/)
   - Location: China
   - Updated: 2026-12-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP Concur- Senior Solution Sales Executive, Strategic Accounts](https://jobs.sap.com/en/jobs/744000169164476/sap-concur-senior-solution-sales-executive-strategic-accounts/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP Concur- Senior Solution Sales Executive, Strategic Accounts](https://jobs.sap.com/en/jobs/744000169164599/sap-concur-senior-solution-sales-executive-strategic-accounts/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP Concur- Senior Solution Sales Executive, Strategic Accounts](https://jobs.sap.com/en/jobs/744000169164529/sap-concur-senior-solution-sales-executive-strategic-accounts/)
+  - Location: China
+  - Updated: 2026-12-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2865,6 +2901,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Client Delivery Manager - Atlanta, GA](https://jobs.sap.com/en/jobs/744000169124799/senior-client-delivery-manager-atlanta-ga/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Client Delivery Manager - Atlanta, GA](https://jobs.sap.com/en/jobs/744000158797015/senior-client-delivery-manager-atlanta-ga/)
   - Location: China
   - Updated: 2026-11-02
@@ -2898,6 +2940,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Senior Data Engineer (f/m/d) - Intelligent Operations](https://jobs.sap.com/en/jobs/744000159655829/senior-data-engineer-fmd-intelligent-operations/)
   - Location: China
   - Updated: 2026-11-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Developer (f/m/d) - AI Enablement & Engineering Productivity](https://jobs.sap.com/en/jobs/744000169179320/senior-developer-fmd-ai-enablement-engineering-productivity/)
+  - Location: China
+  - Updated: 2026-12-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3120,6 +3168,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Services Account Executive (Oil & Gas)](https://jobs.sap.com/en/jobs/744000152319739/services-account-executive-oil-gas/)
   - Location: China
   - Updated: 2026-09-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Services Sales Expert (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000169124510/services-sales-expert-multiple-positions-available/)
+  - Location: China
+  - Updated: 2026-12-29
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3423,6 +3477,18 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Technical Services Manager (SAP Basis)](https://jobs.sap.com/en/jobs/744000169169219/technical-services-manager-sap-basis/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Technical Services Manager (SAP Basis)](https://jobs.sap.com/en/jobs/744000169168959/technical-services-manager-sap-basis/)
+  - Location: China
+  - Updated: 2026-12-29
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Technology Associate Consultant (Six Months Limited Contract)](https://jobs.sap.com/en/jobs/744000152507039/technology-associate-consultant-six-months-limited-contract/)
   - Location: China
   - Updated: 2026-09-30
@@ -3559,13 +3625,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3589,13 +3655,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3607,13 +3673,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3625,7 +3691,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3637,7 +3703,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-28
+  - Updated: 2026-12-29
   - Source: swisscham_china
   - Source type: china_local_static
 
