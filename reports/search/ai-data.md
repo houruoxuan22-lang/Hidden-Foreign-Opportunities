@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-30
+# AI and Data Jobs - 2026-12-31
 
 ## Summary
 
-- Total matching jobs: 185
+- Total matching jobs: 187
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -176,6 +176,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Application AI Engineer - Globalization E-Invoicing Unit](https://jobs.sap.com/en/jobs/744000154722554/application-ai-engineer-globalization-e-invoicing-unit/)
   - Location: China
   - Updated: 2026-10-12
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Application Engineering Associate | AI for SAP Digital Payments](https://jobs.sap.com/en/jobs/744000169376429/application-engineering-associate-ai-for-sap-digital-payments/)
+  - Location: China
+  - Updated: 2026-12-31
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -845,6 +851,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: sap_careers
   - Source type: china_company_career
 
+- [User Experience Design Specialist (f/m/d) AI (CXS)](https://jobs.sap.com/en/jobs/744000169392939/user-experience-design-specialist-fmd-ai-cxs/)
+  - Location: China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
 ### Stripe
 
 - [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8499408)
@@ -1015,15 +1027,15 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
-  - Location: San Francisco, New York City, Seattle
-  - Updated: 2026-12-29
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664)
   - Location: Toronto
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)
+  - Location: San Francisco, New York City, Seattle
+  - Updated: 2026-12-29
   - Source: greenhouse
   - Source type: Unknown source type
 

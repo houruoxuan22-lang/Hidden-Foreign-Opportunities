@@ -1,8 +1,8 @@
-# Mainland China Foreign Employer Jobs - 2026-12-30
+# Mainland China Foreign Employer Jobs - 2026-12-31
 
 ## Summary
 
-- Total matching jobs: 621
+- Total matching jobs: 630
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -264,6 +264,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Application Engineering Associate](https://jobs.sap.com/en/jobs/744000167406770/application-engineering-associate/)
   - Location: China
   - Updated: 2026-12-16
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Application Engineering Associate | AI for SAP Digital Payments](https://jobs.sap.com/en/jobs/744000169376429/application-engineering-associate-ai-for-sap-digital-payments/)
+  - Location: China
+  - Updated: 2026-12-31
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1581,6 +1587,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000169494429/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
+  - Location: Dalian, China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000168851359/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
   - Location: Dalian, China
   - Updated: 2026-12-28
@@ -1944,6 +1956,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [SAP iXp Intern - AI Product Management](https://jobs.sap.com/en/jobs/744000158834039/sap-ixp-intern-ai-product-management/)
   - Location: China
   - Updated: 2026-11-02
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP iXp Intern - Application Lifecycle Management Support Engineer](https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/)
+  - Location: China
+  - Updated: 2026-12-31
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2343,6 +2361,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [SAP NS2 Associate Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169421081/sap-ns2-associate-observability-devops-engineer/)
+  - Location: China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [SAP NS2 Business Data Cloud (BDC) – HANA Cloud Quality Engineer](https://jobs.sap.com/en/jobs/744000164897393/sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer/)
   - Location: China
   - Updated: 2026-12-02
@@ -2448,6 +2472,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [SAP NS2 Senior DevOps Engineer](https://jobs.sap.com/en/jobs/744000160979889/sap-ns2-senior-devops-engineer/)
   - Location: China
   - Updated: 2026-11-11
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [SAP NS2 Senior Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169418714/sap-ns2-senior-observability-devops-engineer/)
+  - Location: China
+  - Updated: 2026-12-31
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3003,6 +3033,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Health Services Specialist](https://jobs.sap.com/en/jobs/744000169394849/senior-health-services-specialist/)
+  - Location: China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Linux and Cloud Administrator | Global Cloud Ops LLD | Pacemaker Operations | Toronto](https://jobs.sap.com/en/jobs/744000159941199/senior-linux-and-cloud-administrator-global-cloud-ops-lld-pacemaker-operations-toronto/)
   - Location: China
   - Updated: 2026-11-06
@@ -3120,6 +3156,18 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Senior Services Engagement Engineer - Philippines](https://jobs.sap.com/en/jobs/744000168141934/senior-services-engagement-engineer-philippines/)
   - Location: China
   - Updated: 2026-12-21
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Solution Sales Executive (m/f/d) - Cloud ERP](https://jobs.sap.com/en/jobs/744000169386529/senior-solution-sales-executive-mfd-cloud-erp/)
+  - Location: China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Senior Solution Sales Executive (m/w/d) - Cloud ERP](https://jobs.sap.com/en/jobs/744000169388968/senior-solution-sales-executive-mwd-cloud-erp/)
+  - Location: China
+  - Updated: 2026-12-31
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3579,6 +3627,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [User Experience Design Specialist (f/m/d) AI (CXS)](https://jobs.sap.com/en/jobs/744000169392939/user-experience-design-specialist-fmd-ai-cxs/)
+  - Location: China
+  - Updated: 2026-12-31
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Value Realization Senior Consultant](https://jobs.sap.com/en/jobs/744000165694599/value-realization-senior-consultant/)
   - Location: China
   - Updated: 2026-12-07
@@ -3655,13 +3709,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3685,13 +3739,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3703,13 +3757,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3721,7 +3775,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3733,7 +3787,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-30
+  - Updated: 2026-12-31
   - Source: swisscham_china
   - Source type: china_local_static
 
