@@ -1,8 +1,8 @@
-# AI and Data Jobs - 2026-12-31
+# AI and Data Jobs - 2027-01-01
 
 ## Summary
 
-- Total matching jobs: 187
+- Total matching jobs: 188
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -266,6 +266,12 @@ Jobs related to AI, data, analytics, machine learning, business intelligence, an
 - [Data Science Developer Intern SAP Business AI Singapore](https://jobs.sap.com/en/jobs/744000163629119/data-science-developer-intern-sap-business-ai-singapore/)
   - Location: China
   - Updated: 2026-11-25
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Developer Associate for SAP HANA Cloud Database — AI-Based Data Integration](https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/)
+  - Location: China
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 

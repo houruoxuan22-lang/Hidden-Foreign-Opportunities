@@ -1,8 +1,8 @@
-# Internships and Early-career Jobs - 2026-12-31
+# Internships and Early-career Jobs - 2027-01-01
 
 ## Summary
 
-- Total matching jobs: 230
+- Total matching jobs: 231
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -493,6 +493,12 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Internship - SAP ERP CDX Team](https://jobs.sap.com/en/jobs/744000169605589/internship-sap-erp-cdx-team/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [iXP - SAP China AI Marketing Intern](https://jobs.sap.com/job/Beijing-iXP-SAP-China-AI-Marketing-Intern-100016/1426364433/)
   - Location: Beijing, China
   - Updated: 2026-09-23
@@ -747,7 +753,7 @@ Jobs that look suitable for interns, new graduates, junior candidates, or early-
 
 - [SAP iXp Intern - Application Lifecycle Management Support Engineer](https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 

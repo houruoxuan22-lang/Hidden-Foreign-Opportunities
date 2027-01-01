@@ -1,8 +1,8 @@
-# Mainland China Foreign Employer Jobs - 2026-12-31
+# Mainland China Foreign Employer Jobs - 2027-01-01
 
 ## Summary
 
-- Total matching jobs: 630
+- Total matching jobs: 635
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -741,6 +741,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Developer Associate for SAP HANA Cloud Database — AI-Based Data Integration](https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Developer Associate for SAP HANA Cloud Database — AI-Based Data Integration](https://jobs.sap.com/en/jobs/744000167584909/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/)
   - Location: China
   - Updated: 2026-12-17
@@ -1065,6 +1071,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Internship - SAP ERP CDX Team](https://jobs.sap.com/en/jobs/744000169605589/internship-sap-erp-cdx-team/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [IT Architecture Senior Specialist (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166752359/it-architecture-senior-specialist-multiple-positions-available/)
   - Location: China
   - Updated: 2026-12-13
@@ -1179,6 +1191,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Manager, Product Builder](https://jobs.sap.com/en/jobs/744000169545957/manager-product-builder/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Marketing Execution Expert- JingDigital--BJ/SH](https://jobs.sap.com/job/Beijing-Marketing-Execution-Expert-JingDigital-BJSH-100016/1418500233/)
   - Location: Beijing, China
   - Updated: 2026-09-06
@@ -1278,6 +1296,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 - [Platform Engineer (f/m/d) AI Foundation](https://jobs.sap.com/en/jobs/744000163978608/platform-engineer-fmd-ai-foundation/)
   - Location: China
   - Updated: 2026-11-27
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Platform Engineering Expert](https://jobs.sap.com/en/jobs/744000169533324/platform-engineering-expert/)
+  - Location: China
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1589,7 +1613,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000169494429/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
   - Location: Dalian, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -1961,7 +1985,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP iXp Intern - Application Lifecycle Management Support Engineer](https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2363,7 +2387,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP NS2 Associate Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169421081/sap-ns2-associate-observability-devops-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -2477,7 +2501,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [SAP NS2 Senior Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169418714/sap-ns2-senior-observability-devops-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3105,6 +3129,12 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Senior Product Security Engineer](https://jobs.sap.com/en/jobs/744000169605729/senior-product-security-engineer/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Senior Product Security Engineer / DevSecOps](https://jobs.sap.com/en/jobs/744000158564665/senior-product-security-engineer-devsecops/)
   - Location: China
   - Updated: 2026-10-30
@@ -3709,13 +3739,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3739,13 +3769,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3757,13 +3787,13 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3775,7 +3805,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 
@@ -3787,7 +3817,7 @@ Jobs likely to be useful for China-based job seekers, including foreign employer
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Source type: china_local_static
 

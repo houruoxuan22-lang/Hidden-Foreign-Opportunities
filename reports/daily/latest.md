@@ -1,8 +1,8 @@
-# Daily Foreign Job Radar - 2026-12-31
+# Daily Foreign Job Radar - 2027-01-01
 
 ## Summary
 
-- Total relevant jobs: 1308
+- Total relevant jobs: 1313
 - Companies tracked in this report: 6
 - China / APAC relevant jobs: 96
 - Global remote jobs: 434
@@ -14,14 +14,14 @@
 
 - Communication: 226
 - Sales: 164
-- Project Management: 149
-- Python: 111
-- SQL: 107
+- Project Management: 150
+- Python: 113
+- SQL: 108
 - Operations: 71
 - Consulting: 65
 - Excel: 64
 - CRM: 60
-- Engineering: 50
+- Engineering: 51
 - Product: 46
 - Customer Success: 38
 - Mandarin: 29
@@ -43,49 +43,49 @@
 
 - [Office & IT Assistant](https://swisscham.com.cn/jobs/office-it-assistant)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Operation Officer in Changzhou](https://swisscham.com.cn/jobs/marketing-operation-officer-changzhou)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Marketing & Communications Specialist in Shanghai](https://swisscham.com.cn/jobs/marketing-communications-specialist-shanghai)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Procurement Engineer](https://swisscham.com.cn/jobs/kuk-coils-procurement-engineer)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [KUK Coils | Process Engineer](https://swisscham.com.cn/jobs/kuk-coils-process-engineer)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Assistant) Manager – Account Management](https://swisscham.com.cn/jobs/assistant-manager-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [(Senior) Associate – Account Management](https://swisscham.com.cn/jobs/senior-associate-account-management)
   - Location: Shanghai, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
 - [Sea Freight Product Manager](https://swisscham.com.cn/jobs/sea-freight-product-manager)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: swisscham_china
   - Status: Listed on official career page at report generation
 
@@ -133,27 +133,57 @@
 
 #### SAP China
 
+- [Senior Product Security Engineer](https://jobs.sap.com/en/jobs/744000169605729/senior-product-security-engineer/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Internship - SAP ERP CDX Team](https://jobs.sap.com/en/jobs/744000169605589/internship-sap-erp-cdx-team/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Manager, Product Builder](https://jobs.sap.com/en/jobs/744000169545957/manager-product-builder/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Platform Engineering Expert](https://jobs.sap.com/en/jobs/744000169533324/platform-engineering-expert/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
+- [Developer Associate for SAP HANA Cloud Database — AI-Based Data Integration](https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/)
+  - Location: China
+  - Updated: 2027-01-01
+  - Source: sap_careers
+  - Status: Listed on official career page at report generation
+
 - [SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)](https://jobs.sap.com/en/jobs/744000169494429/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/)
   - Location: Dalian, China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP iXp Intern - Application Lifecycle Management Support Engineer](https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP NS2 Associate Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169421081/sap-ns2-associate-observability-devops-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
 - [SAP NS2 Senior Observability DevOps Engineer](https://jobs.sap.com/en/jobs/744000169418714/sap-ns2-senior-observability-devops-engineer/)
   - Location: China
-  - Updated: 2026-12-31
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Status: Listed on official career page at report generation
 
@@ -6217,12 +6247,6 @@
   - Source: greenhouse
   - Status: Listed on official career page at report generation
 
-- [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478)
-  - Location: The Netherlands, Remote
-  - Updated: 2026-12-17
-  - Source: greenhouse
-  - Status: Listed on official career page at report generation
-
 - [Enterprise Sales Engineer - Canada](https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889)
   - Location: Ontario, Canada, Remote
   - Updated: 2026-12-22
@@ -6567,6 +6591,12 @@
 
 - [Strategic Account Executive (SLED)](https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034)
   - Location: Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote
+  - Updated: 2026-12-17
+  - Source: greenhouse
+  - Status: Listed on official career page at report generation
+
+- [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478)
+  - Location: The Netherlands, Remote
   - Updated: 2026-12-17
   - Source: greenhouse
   - Status: Listed on official career page at report generation

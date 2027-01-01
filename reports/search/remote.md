@@ -1,8 +1,8 @@
-# Remote Jobs - 2026-12-31
+# Remote Jobs - 2027-01-01
 
 ## Summary
 
-- Total matching jobs: 853
+- Total matching jobs: 854
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -1856,6 +1856,12 @@ Jobs with remote or distributed work signals.
 - [Platform Engineer](https://jobs.sap.com/en/jobs/744000153220909/platform-engineer/)
   - Location: China
   - Updated: 2026-10-05
+  - Source: sap_careers
+  - Source type: china_company_career
+
+- [Platform Engineering Expert](https://jobs.sap.com/en/jobs/744000169533324/platform-engineering-expert/)
+  - Location: China
+  - Updated: 2027-01-01
   - Source: sap_careers
   - Source type: china_company_career
 

@@ -1,24 +1,24 @@
-# Weekly Job Trend Report - 2026-12-31
+# Weekly Job Trend Report - 2027-01-01
 
 ## Summary
 
-- Snapshot window: 2026-12-25 to 2026-12-31
+- Snapshot window: 2026-12-26 to 2027-01-01
 - Snapshot days available: 7
-- Latest total relevant jobs: 1308
-- Change vs first available snapshot: 26
+- Latest total relevant jobs: 1313
+- Change vs first available snapshot: 31
 
 ## Skill Trend Signals
 
 - Communication: 226 (0)
 - Sales: 164 (+2)
-- Project Management: 149 (+3)
-- Python: 111 (0)
-- SQL: 107 (0)
+- Project Management: 150 (+4)
+- Python: 113 (+2)
+- SQL: 108 (+1)
 - Operations: 71 (+1)
 - Consulting: 65 (+3)
 - Excel: 64 (+3)
 - CRM: 60 (+1)
-- Engineering: 50 (0)
+- Engineering: 51 (+1)
 - Product: 46 (0)
 - Customer Success: 38 (0)
 - Mandarin: 29 (0)
@@ -27,7 +27,7 @@
 
 ## Job Distribution by Section
 
-- Mainland China Foreign Employer Jobs: 630
+- Mainland China Foreign Employer Jobs: 635
 - Global Remote Jobs: 434
 - China / APAC Relevant Jobs: 96
 - US / Canada Jobs: 52
@@ -36,7 +36,7 @@
 
 ## Top Companies in Latest Snapshot
 
-- SAP China: 604
+- SAP China: 609
 - Stripe: 415
 - Datadog: 189
 - Cloudflare: 74
