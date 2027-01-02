@@ -1,8 +1,8 @@
-# Remote Jobs - 2027-01-01
+# Remote Jobs - 2027-01-02
 
 ## Summary
 
-- Total matching jobs: 854
+- Total matching jobs: 855
 - Source file: `data/jobs.json`
 
 ## Notes
@@ -1861,7 +1861,7 @@ Jobs with remote or distributed work signals.
 
 - [Platform Engineering Expert](https://jobs.sap.com/en/jobs/744000169533324/platform-engineering-expert/)
   - Location: China
-  - Updated: 2027-01-01
+  - Updated: 2027-01-02
   - Source: sap_careers
   - Source type: china_company_career
 
@@ -3059,6 +3059,12 @@ Jobs with remote or distributed work signals.
   - Source: sap_careers
   - Source type: china_company_career
 
+- [Success Plan Manager (SPM) / Lead Technical Quality Manager](https://jobs.sap.com/en/jobs/744000169636919/success-plan-manager-spm-lead-technical-quality-manager/)
+  - Location: China
+  - Updated: 2027-01-02
+  - Source: sap_careers
+  - Source type: china_company_career
+
 - [Success Plan Manager - Specialist - Midwest](https://jobs.sap.com/en/jobs/744000160270519/success-plan-manager-specialist-midwest/)
   - Location: China
   - Updated: 2026-11-09
@@ -3235,14 +3241,14 @@ Jobs with remote or distributed work signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
-  - Location: San Francisco, Seattle, Remote
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
+  - Location: US-SF, US-Seattle, US-West-Remote
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343)
-  - Location: US-SF, US-Seattle, US-West-Remote
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261)
+  - Location: San Francisco, Seattle, Remote
   - Updated: 2026-12-15
   - Source: greenhouse
   - Source type: Unknown source type
@@ -5077,15 +5083,15 @@ Jobs with remote or distributed work signals.
   - Source: greenhouse
   - Source type: Unknown source type
 
-- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7377101)
-  - Location: Seattle, WA, Remote-US
-  - Updated: 2026-12-21
-  - Source: greenhouse
-  - Source type: Unknown source type
-
 - [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7917880)
   - Location: Remote - US
   - Updated: 2026-12-15
+  - Source: greenhouse
+  - Source type: Unknown source type
+
+- [Technical Solutions Engineer](https://stripe.com/jobs/search?gh_jid=7377101)
+  - Location: Seattle, WA, Remote-US
+  - Updated: 2026-12-21
   - Source: greenhouse
   - Source type: Unknown source type
 
